@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T17:13:56.516630+03:00",
- "generated_label": "الأربعاء 16 ديسمبر 2026 — 17:13",
+ "generated_at": "2026-12-17T12:40:30.271439+03:00",
+ "generated_label": "الخميس 17 ديسمبر 2026 — 12:40",
  "currency": "SAR",
  "currency_label": "ر.س",
  "repo": "EHomaily/flight-radar",
@@ -590,49 +590,6 @@
     {
      "source": "aviasales",
      "origin": "JED",
-     "destination": "DMM",
-     "depart": "2027-02-02",
-     "price": 427.5,
-     "ret": "2027-02-05",
-     "origin_airport": "JED",
-     "destination_airport": "DMM",
-     "airline": "F3",
-     "flight_number": "309",
-     "transfers": 0,
-     "return_transfers": 0,
-     "duration": 255,
-     "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318015732001801580100000115JEDDMM18018417001801850100000140DMMJED_44257169576ae3544695e3a2f8595b7a_9463&search_date=16122026&expected_price_uuid=01a27d01-d00c-8040-6686-011403247afc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AxBmtdB8qZtNpMgIwpSTKg&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-dammam/tickets-jed-dmm/?ddate=2027-02-02&rdate=2027-02-05&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/dmm/270202/270205/?adultsv2=1&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-DMM/2027-02-02/2027-02-05?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 3,
-     "origin_name": "جدة",
-     "destination_name": "الدمام",
-     "airline_name": "طيران أديل",
-     "stops": "مباشر",
-     "depart_label": "الثلاثاء 2 فبراير 2027",
-     "ret_label": "الجمعة 5 فبراير 2027"
-    },
-    {
-     "source": "aviasales",
-     "origin": "JED",
      "destination": "AHB",
      "depart": "2027-01-01",
      "price": 435.0,
@@ -758,6 +715,49 @@
      "stops": "مباشر",
      "depart_label": "الجمعة 29 يناير 2027",
      "ret_label": "الاثنين 1 فبراير 2027"
+    },
+    {
+     "source": "aviasales",
+     "origin": "JED",
+     "destination": "DMM",
+     "depart": "2027-02-02",
+     "price": 438.75,
+     "ret": "2027-02-05",
+     "origin_airport": "JED",
+     "destination_airport": "DMM",
+     "airline": "F3",
+     "flight_number": "323",
+     "transfers": 0,
+     "return_transfers": 0,
+     "duration": 255,
+     "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318016095001801616400000115JEDDMM18018678001801876200000140DMMJED_4d5c5c467c981074ea71d53b44517573_9815&search_date=17122026&expected_price_uuid=01a28228-2c83-8040-288b-97cfec1abfff&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9oIAw5suOW1wVkLKKSkaGw&expected_price_source=share&expected_price_currency=usd&expected_price=117",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
+     "verified": false,
+     "cached_price": null,
+     "compare_links": [
+      {
+       "name": "Trip.com",
+       "url": "https://www.trip.com/flights/jeddah-to-dammam/tickets-jed-dmm/?ddate=2027-02-02&rdate=2027-02-05&flighttype=d"
+      },
+      {
+       "name": "Skyscanner",
+       "url": "https://www.skyscanner.net/transport/flights/jed/dmm/270202/270205/?adultsv2=1&cabinclass=economy"
+      },
+      {
+       "name": "Kayak",
+       "url": "https://www.kayak.com/flights/JED-DMM/2027-02-02/2027-02-05?sort=price_a"
+      }
+     ],
+     "discount_name": null,
+     "discount_price": null,
+     "discount_for_alerts": false,
+     "stay": 3,
+     "origin_name": "جدة",
+     "destination_name": "الدمام",
+     "airline_name": "طيران أديل",
+     "stops": "مباشر",
+     "depart_label": "الثلاثاء 2 فبراير 2027",
+     "ret_label": "الجمعة 5 فبراير 2027"
     },
     {
      "source": "aviasales",
@@ -943,54 +943,6 @@
     {
      "source": "aviasales",
      "origin": "JED",
-     "destination": "DMM",
-     "depart": "2027-02-02",
-     "price": 427.5,
-     "ret": "2027-02-05",
-     "origin_airport": "JED",
-     "destination_airport": "DMM",
-     "airline": "F3",
-     "flight_number": "309",
-     "transfers": 0,
-     "return_transfers": 0,
-     "duration": 255,
-     "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318015732001801580100000115JEDDMM18018417001801850100000140DMMJED_44257169576ae3544695e3a2f8595b7a_9463&search_date=16122026&expected_price_uuid=01a27d01-d00c-8040-6686-011403247afc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AxBmtdB8qZtNpMgIwpSTKg&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-dammam/tickets-jed-dmm/?ddate=2027-02-02&rdate=2027-02-05&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/dmm/270202/270205/?adultsv2=1&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-DMM/2027-02-02/2027-02-05?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 3,
-     "origin_name": "جدة",
-     "destination_name": "الدمام",
-     "airline_name": "طيران أديل",
-     "stops": "مباشر",
-     "depart_label": "الثلاثاء 2 فبراير 2027",
-     "ret_label": "الجمعة 5 فبراير 2027",
-     "ref": {
-      "missing": true,
-      "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDUlVIcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
-     }
-    },
-    {
-     "source": "aviasales",
-     "origin": "JED",
      "destination": "TUU",
      "depart": "2027-01-10",
      "price": 438.75,
@@ -1039,6 +991,54 @@
     {
      "source": "aviasales",
      "origin": "JED",
+     "destination": "DMM",
+     "depart": "2027-02-02",
+     "price": 438.75,
+     "ret": "2027-02-05",
+     "origin_airport": "JED",
+     "destination_airport": "DMM",
+     "airline": "F3",
+     "flight_number": "323",
+     "transfers": 0,
+     "return_transfers": 0,
+     "duration": 255,
+     "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318016095001801616400000115JEDDMM18018678001801876200000140DMMJED_4d5c5c467c981074ea71d53b44517573_9815&search_date=17122026&expected_price_uuid=01a28228-2c83-8040-288b-97cfec1abfff&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9oIAw5suOW1wVkLKKSkaGw&expected_price_source=share&expected_price_currency=usd&expected_price=117",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
+     "verified": false,
+     "cached_price": null,
+     "compare_links": [
+      {
+       "name": "Trip.com",
+       "url": "https://www.trip.com/flights/jeddah-to-dammam/tickets-jed-dmm/?ddate=2027-02-02&rdate=2027-02-05&flighttype=d"
+      },
+      {
+       "name": "Skyscanner",
+       "url": "https://www.skyscanner.net/transport/flights/jed/dmm/270202/270205/?adultsv2=1&cabinclass=economy"
+      },
+      {
+       "name": "Kayak",
+       "url": "https://www.kayak.com/flights/JED-DMM/2027-02-02/2027-02-05?sort=price_a"
+      }
+     ],
+     "discount_name": null,
+     "discount_price": null,
+     "discount_for_alerts": false,
+     "stay": 3,
+     "origin_name": "جدة",
+     "destination_name": "الدمام",
+     "airline_name": "طيران أديل",
+     "stops": "مباشر",
+     "depart_label": "الثلاثاء 2 فبراير 2027",
+     "ret_label": "الجمعة 5 فبراير 2027",
+     "ref": {
+      "missing": true,
+      "origin_name": "الرياض",
+      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDUlVIcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
+     }
+    },
+    {
+     "source": "aviasales",
+     "origin": "JED",
      "destination": "MED",
      "depart": "2027-01-10",
      "price": 495.0,
@@ -1082,6 +1082,54 @@
       "missing": true,
       "origin_name": "الرياض",
       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDUlVIcgUSA01FRBoaEgoyMDI3LTAxLTE3agUSA01FRHIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
+     }
+    },
+    {
+     "source": "aviasales",
+     "origin": "JED",
+     "destination": "ELQ",
+     "depart": "2027-02-01",
+     "price": 528.75,
+     "ret": "2027-02-04",
+     "origin_airport": "JED",
+     "destination_airport": "ELQ",
+     "airline": "F3",
+     "flight_number": "401",
+     "transfers": 0,
+     "return_transfers": 0,
+     "duration": 170,
+     "link": "https://www.aviasales.com/search/JED0102ELQ04021?t=F318014961001801500900000080JEDELQ18017505001801755900000090ELQJED_008d56b7dd8c2b8ce6c0b06d5dec1999_11784&search_date=16122026&expected_price_uuid=01a2802b-a743-8030-e0e0-51baa23d0b0c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3I208uGWmCjWt8ppSn-SxA&expected_price_source=share&expected_price_currency=usd&expected_price=141",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDFqBRIDSkVEcgUSA0VMURoaEgoyMDI3LTAyLTA0agUSA0VMUXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
+     "verified": false,
+     "cached_price": null,
+     "compare_links": [
+      {
+       "name": "Trip.com",
+       "url": "https://www.trip.com/flights/jeddah-to-buraydah/tickets-jed-elq/?ddate=2027-02-01&rdate=2027-02-04&flighttype=d"
+      },
+      {
+       "name": "Skyscanner",
+       "url": "https://www.skyscanner.net/transport/flights/jed/elq/270201/270204/?adultsv2=1&cabinclass=economy"
+      },
+      {
+       "name": "Kayak",
+       "url": "https://www.kayak.com/flights/JED-ELQ/2027-02-01/2027-02-04?sort=price_a"
+      }
+     ],
+     "discount_name": null,
+     "discount_price": null,
+     "discount_for_alerts": false,
+     "stay": 3,
+     "origin_name": "جدة",
+     "destination_name": "القصيم",
+     "airline_name": "طيران أديل",
+     "stops": "مباشر",
+     "depart_label": "الاثنين 1 فبراير 2027",
+     "ret_label": "الخميس 4 فبراير 2027",
+     "ref": {
+      "missing": true,
+      "origin_name": "الرياض",
+      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDFqBRIDUlVIcgUSA0VMURoaEgoyMDI3LTAyLTA0agUSA0VMUXIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
      }
     },
     {
@@ -1280,9 +1328,9 @@
      "source": "aviasales",
      "origin": "JED",
      "destination": "ADD",
-     "depart": "2027-01-17",
-     "price": 881.25,
-     "ret": "2027-01-24",
+     "depart": "2027-01-13",
+     "price": 892.5,
+     "ret": "2027-01-20",
      "origin_airport": "JED",
      "destination_airport": "ADD",
      "airline": "XY",
@@ -1290,22 +1338,22 @@
      "transfers": 0,
      "return_transfers": 0,
      "duration": 275,
-     "link": "https://www.aviasales.com/search/JED1701ADD24011?t=XY18001527001800160800000135JEDADD18007908001800799200000140ADDJED_4eaa65160d385e22ae9be60fd4b27131_19564&search_date=14122026&expected_price_uuid=01a27543-a97b-8040-20a9-a201bb3bae12&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tQ8gzzoBRrAoU-Y2lWmqhA&expected_price_source=share&expected_price_currency=usd&expected_price=235",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTdqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTI0agUSA0FERHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
+     "link": "https://www.aviasales.com/search/JED1301ADD20011?t=XY17998071001799815200000135JEDADD18004233001800431700000140ADDJED_cf629d632a72b82ebe07baa88ad14e17_19783&search_date=15122026&expected_price_uuid=01a27a6a-6776-8040-a629-009122ede411&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vk99oO-dRbnTDAJl3msoJw&expected_price_source=share&expected_price_currency=usd&expected_price=238",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTIwagUSA0FERHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
      "compare_links": [
       {
        "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-addis-ababa/tickets-jed-add/?ddate=2027-01-17&rdate=2027-01-24&flighttype=d"
+       "url": "https://www.trip.com/flights/jeddah-to-addis-ababa/tickets-jed-add/?ddate=2027-01-13&rdate=2027-01-20&flighttype=d"
       },
       {
        "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/add/270117/270124/?adultsv2=1&cabinclass=economy"
+       "url": "https://www.skyscanner.net/transport/flights/jed/add/270113/270120/?adultsv2=1&cabinclass=economy"
       },
       {
        "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-ADD/2027-01-17/2027-01-24?sort=price_a"
+       "url": "https://www.kayak.com/flights/JED-ADD/2027-01-13/2027-01-20?sort=price_a"
       }
      ],
      "discount_name": null,
@@ -1316,12 +1364,12 @@
      "destination_name": "أديس أبابا",
      "airline_name": "طيران ناس",
      "stops": "مباشر",
-     "depart_label": "الأحد 17 يناير 2027",
-     "ret_label": "الأحد 24 يناير 2027",
+     "depart_label": "الأربعاء 13 يناير 2027",
+     "ret_label": "الأربعاء 20 يناير 2027",
      "ref": {
       "missing": true,
       "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTdqBRIDUlVIcgUSA0FERBoaEgoyMDI3LTAxLTI0agUSA0FERHIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDUlVIcgUSA0FERBoaEgoyMDI3LTAxLTIwagUSA0FERHIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
      }
     },
     {
@@ -1419,54 +1467,6 @@
       "origin_name": "الرياض",
       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTVqBRIDUlVIcgUSA0FVSBoaEgoyMDI3LTAxLTE5agUSA0FVSHIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
      }
-    },
-    {
-     "source": "aviasales",
-     "origin": "JED",
-     "destination": "SSH",
-     "depart": "2027-01-27",
-     "price": 918.75,
-     "ret": "2027-02-03",
-     "origin_airport": "JED",
-     "destination_airport": "SSH",
-     "airline": "SV",
-     "flight_number": "325",
-     "transfers": 0,
-     "return_transfers": 0,
-     "duration": 210,
-     "link": "https://www.aviasales.com/search/JED2701SSH03021?t=SV18010599001801062600000105JEDSSH18016722001801682100000105SSHJED_b9784412f3eeb452f4ad1b76bb23c458_20183&search_date=10122026&expected_price_uuid=01a2600f-8adb-8030-a6ef-9418f9cf4f57&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=u4m8waLBF-cuUe-vqF4mqQ&expected_price_source=share&expected_price_currency=usd&expected_price=245",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjdqBRIDSkVEcgUSA1NTSBoaEgoyMDI3LTAyLTAzagUSA1NTSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-sharm-el-sheikh/tickets-jed-ssh/?ddate=2027-01-27&rdate=2027-02-03&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/ssh/270127/270203/?adultsv2=1&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-SSH/2027-01-27/2027-02-03?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 7,
-     "origin_name": "جدة",
-     "destination_name": "شرم الشيخ",
-     "airline_name": "السعودية",
-     "stops": "مباشر",
-     "depart_label": "الأربعاء 27 يناير 2027",
-     "ret_label": "الأربعاء 3 فبراير 2027",
-     "ref": {
-      "missing": true,
-      "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjdqBRIDUlVIcgUSA1NTSBoaEgoyMDI3LTAyLTAzagUSA1NTSHIFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
-     }
     }
    ],
    "missing_destinations": [],
@@ -1476,24 +1476,14 @@
      "label": "ديسمبر 2026",
      "days": [
       {
-       "date": "2026-12-16",
-       "price": 2842.5,
-       "destination": "VIE",
-       "destination_name": "فيينا",
-       "verified": false,
-       "ret": "2026-12-20",
-       "link": "https://www.aviasales.com/search/JED1612VIE20121?t=EY17974545001797489300000700JEDAUHVIE17977806001797848700001015VIECAIJED_772bfc73cfc2994eb14caf33102ebb65_62207&search_date=10122026&expected_price_uuid=01a25d92-38ee-8040-a1aa-096dcc5f2f9b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WaATqGi5g6dcUYq-ZIUHZQ&expected_price_source=share&expected_price_currency=usd&expected_price=758",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTZqBRIDSkVEcgUSA1ZJRRoaEgoyMDI2LTEyLTIwagUSA1ZJRXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
        "date": "2026-12-17",
-       "price": 1601.25,
-       "destination": "TZX",
-       "destination_name": "طرابزون",
+       "price": 3105.0,
+       "destination": "CCJ",
+       "destination_name": "كاليكوت",
        "verified": false,
-       "ret": "2026-12-24",
-       "link": "https://www.aviasales.com/search/JED1712TZX24121?t=PC17974854001797516600000520JEDSAWTZX17981232001798246500002055TZXSAWHRGJED_50fa24fa4ddd7c9a0e191aeb417b7ff4_35441&search_date=15122026&expected_price_uuid=01a27ac4-16c2-8031-67c1-de7e386644b7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8KrN8AXQm5RNxlivd9tQRQ&expected_price_source=share&expected_price_currency=usd&expected_price=427",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTdqBRIDSkVEcgUSA1RaWBoaEgoyMDI2LTEyLTI0agUSA1RaWHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2026-12-21",
+       "link": "https://www.aviasales.com/search/JED1712CCJ21121?t=3L17975265001797564000000475JEDMCTCCJ17978304001797950700002155CCJAUHKWIJED_a6f5b37913c74b8150023781f49bc73f_68661&search_date=12122026&expected_price_uuid=01a26ba6-73b3-8040-2030-2716cb0b767a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gk8GOGGOpBSUPtvscD2dhA&expected_price_source=share&expected_price_currency=usd&expected_price=828",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTdqBRIDSkVEcgUSA0NDShoaEgoyMDI2LTEyLTIxagUSA0NDSnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-18",
@@ -1507,12 +1497,12 @@
       },
       {
        "date": "2026-12-19",
-       "price": 877.5,
+       "price": 937.5,
        "destination": "DMM",
        "destination_name": "الدمام",
        "verified": false,
        "ret": "2026-12-22",
-       "link": "https://www.aviasales.com/search/JED1912DMM22121?t=F317976474001797705600000970JEDELQDMM17979048001797913200000140DMMJED_c16126de75235467c7edeac6f1c0066e_19430&search_date=15122026&expected_price_uuid=01a27a5b-57b4-8040-2224-bfff7b795d40&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kgZci1zXKYhbcOGlNBmOtA&expected_price_source=share&expected_price_currency=usd&expected_price=234",
+       "link": "https://www.aviasales.com/search/JED1912DMM22121?t=XY17976834001797705600000370JEDELQDMM17979839401797992700000146DMMJED_01310bfca771b9f78c45adba9a8373aa_20920&search_date=16122026&expected_price_uuid=01a28124-ac4a-8040-603a-2a5c263a8239&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F1kl7v6IL5HZgITvfDIv3w&expected_price_source=share&expected_price_currency=usd&expected_price=250",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTlqBRIDSkVEcgUSA0RNTRoaEgoyMDI2LTEyLTIyagUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
@@ -1527,33 +1517,23 @@
       },
       {
        "date": "2026-12-21",
-       "price": 1593.75,
-       "destination": "SSH",
-       "destination_name": "شرم الشيخ",
+       "price": 1365.0,
+       "destination": "MCT",
+       "destination_name": "مسقط",
        "verified": false,
-       "ret": "2026-12-27",
-       "link": "https://www.aviasales.com/search/JED2112SSH27121?t=F317978880001797929400000750JEDCAISSH17984142001798483200001090SSHCAIKWIJED_8b64ad370dc231c0e9b0bf575b8edb88_35411&search_date=16122026&expected_price_uuid=01a27e8b-192f-8040-6440-c53be910e132&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ID0-rESyhhDPyDLqUxyBWg&expected_price_source=share&expected_price_currency=usd&expected_price=425",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSkVEcgUSA1NTSBoaEgoyMDI2LTEyLTI3agUSA1NTSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2026-12-24",
+       "link": "https://www.aviasales.com/search/JED2112MCT24121?t=GF17978604001797894600000510JEDBAHMCT17981565001798202400000825MCTBAHJED_550d98d4694e32de054fb7c2cd35230b_30129&search_date=11122026&expected_price_uuid=01a2652e-5ae3-8040-6329-cd9e98ef3e9b&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=Zx4QGNsU9rcvWb6h_BVLVg&expected_price_source=share&expected_price_currency=usd&expected_price=364",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSkVEcgUSA01DVBoaEgoyMDI2LTEyLTI0agUSA01DVHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-22",
-       "price": 1196.25,
+       "price": 1215.0,
        "destination": "SHJ",
        "destination_name": "الشارقة",
        "verified": false,
-       "ret": "2026-12-25",
-       "link": "https://www.aviasales.com/search/JED2212SHJ25121?t=XY17979357001797948900000160JEDSHJ17982270001798236300000215DXBJED_aa6dca0d55054c53a1ace651d0dca13b_26496&search_date=14122026&expected_price_uuid=01a27363-c766-8030-250b-2db58bd22584&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nlV_n8E2MwJ5NYeyPv919g&expected_price_source=share&expected_price_currency=usd&expected_price=319",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjJqBRIDSkVEcgUSA1NIShoaEgoyMDI2LTEyLTI1agUSA1NISnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2026-12-23",
-       "price": 2160.0,
-       "destination": "TAS",
-       "destination_name": "طشقند",
-       "verified": false,
-       "ret": "2026-12-30",
-       "link": "https://www.aviasales.com/search/JED2312TAS30121?t=RJ17980593001798161000001575JEDAUHTAS17986110001798697400001560TASAMMJED_0de4e09e58e582d8a094bed378479273_47654&search_date=11122026&expected_price_uuid=01a264e9-ba76-8031-2c13-a3570e21efd2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oW7qBdGq1thRGZwIGF99gQ&expected_price_source=share&expected_price_currency=usd&expected_price=576",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDSkVEcgUSA1RBUxoaEgoyMDI2LTEyLTMwagUSA1RBU3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2026-12-26",
+       "link": "https://www.aviasales.com/search/JED2212SHJ26121?t=XY17979357001797948900000160JEDSHJ17983134001798322700000215DXBJED_abb6ed30294d0887170897ec17cb1dde_27029&search_date=17122026&expected_price_uuid=01a2832e-698f-8030-2a86-4cc69df4b88d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fljm6tBcxJoDr7bbQXeM7Q&expected_price_source=share&expected_price_currency=usd&expected_price=324",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjJqBRIDSkVEcgUSA1NIShoaEgoyMDI2LTEyLTI2agUSA1NISnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-24",
@@ -1574,6 +1554,16 @@
        "ret": "2026-12-30",
        "link": "https://www.aviasales.com/search/JED2512BAH30121?t=GF17981784001798185900000125JEDBAH17986536001798662900000155BAHJED_88e8eb2f68af352c9e4c43d34ba3d084_27233&search_date=13122026&expected_price_uuid=01a2713b-474a-8031-2c64-7b0ee5fd17bb&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=xk3Ona00S9x0vG1q9L491g&expected_price_source=share&expected_price_currency=usd&expected_price=328",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjVqBRIDSkVEcgUSA0JBSBoaEgoyMDI2LTEyLTMwagUSA0JBSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2026-12-26",
+       "price": 1331.25,
+       "destination": "HMB",
+       "destination_name": "سوهاج",
+       "verified": false,
+       "ret": "2027-01-01",
+       "link": "https://www.aviasales.com/search/JED2612HMB01011?t=SM17982522001798321500001215JEDELQHMB17988423001798851900000100HMBJED_d9359a0fd8bcf5a454caff4d01dbccde_29760&search_date=16122026&expected_price_uuid=01a27fc9-63b8-8040-63b4-a054a0904de7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l_MigJVyhywsTqqMov8o_A&expected_price_source=share&expected_price_currency=usd&expected_price=355",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDSkVEcgUSA0hNQhoaEgoyMDI3LTAxLTAxagUSA0hNQnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-27",
@@ -1708,13 +1698,13 @@
       },
       {
        "date": "2027-01-08",
-       "price": 2231.25,
-       "destination": "CCJ",
-       "destination_name": "كاليكوت",
+       "price": 2111.25,
+       "destination": "PEW",
+       "destination_name": "بيشاور",
        "verified": false,
-       "ret": "2027-01-13",
-       "link": "https://www.aviasales.com/search/JED0801CCJ13011?t=G917994045001799463600000835JEDSHJCCJ17998116001799834100000525CCJSHJJED_f169c221b9c14854bbd4a58e5ff72085_49362&search_date=15122026&expected_price_uuid=01a27c07-3e6d-8040-a5b0-63674fcbacff&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WSy0uN_1mA745BiSBGnNSg&expected_price_source=share&expected_price_currency=usd&expected_price=595",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDhqBRIDSkVEcgUSA0NDShoaEgoyMDI3LTAxLTEzagUSA0NDSnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-15",
+       "link": "https://www.aviasales.com/search/JED0801PEW15011?t=G917994045001799467200000925JEDSHJPEW18000135001800093300001450PEWSHJJED_8abcca662c87a6c30278411d2b6a08cc_46864&search_date=15122026&expected_price_uuid=01a277dd-83aa-8040-61c3-d6d958becceb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CjeDt5Dzrle0lHjUCtZ4tw&expected_price_source=share&expected_price_currency=usd&expected_price=563",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDhqBRIDSkVEcgUSA1BFVxoaEgoyMDI3LTAxLTE1agUSA1BFV3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-09",
@@ -1735,6 +1725,16 @@
        "ret": "2027-01-15",
        "link": "https://www.aviasales.com/search/JED1001TUU15011?t=XY17996067001799612400000095JEDTUU18000468001800052800000100TUUJED_f052c1f8c6edb29bd882deb1dcff1da0_9714&search_date=13122026&expected_price_uuid=01a26f20-c17c-8030-a48c-37152f321a69&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0nXV_ZAApwC7GcVYhlD0tA&expected_price_source=share&expected_price_currency=usd&expected_price=117",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDSkVEcgUSA1RVVRoaEgoyMDI3LTAxLTE1agUSA1RVVXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-01-11",
+       "price": 911.25,
+       "destination": "ADD",
+       "destination_name": "أديس أبابا",
+       "verified": false,
+       "ret": "2027-01-18",
+       "link": "https://www.aviasales.com/search/JED1101ADD18011?t=XY17996565001799664600000135JEDADD18002724001800280800000140ADDJED_087c56671d72602bb943353b9acf65e1_20364&search_date=16122026&expected_price_uuid=01a27f90-6035-8040-a74c-32a9b1648e43&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w-HBUw_tFyGI0qoVimfFhw&expected_price_source=share&expected_price_currency=usd&expected_price=243",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTFqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTE4agUSA0FERHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-12",
@@ -1828,12 +1828,12 @@
       },
       {
        "date": "2027-01-21",
-       "price": 1957.5,
+       "price": 1848.75,
        "destination": "MOW",
        "destination_name": "موسكو",
        "verified": false,
        "ret": "2027-01-26",
-       "link": "https://www.aviasales.com/search/JED2101MOW26011?t=DP18005487001800663900001920JEDISTVKO18009414001801022400001350VKOESBJED_8c295391f0529d6577a9c59b4264342f_42871&search_date=09122026&expected_price_uuid=01a25bb0-2cbd-8031-2da2-3048cb2e9af7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEgxAO2Bhj6ckVmYtSb4ZA&expected_price_source=share&expected_price_currency=usd&expected_price=522",
+       "link": "https://www.aviasales.com/search/JED2101MOW26011?t=VF18005106001800594000001390JEDSAWVKO18009414001801022400001350VKOESBJED_cf07d01f63c888c58df778152c772c4b_41312&search_date=16122026&expected_price_uuid=01a27ff0-ccaa-8040-a1b9-af0d3432bd3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_10lm7wOkk3um2JwM3i-vQ&expected_price_source=share&expected_price_currency=usd&expected_price=493",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjFqBRIDSkVEcgUSA1ZLTxoaEgoyMDI3LTAxLTI2agUSA1ZLT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
@@ -1848,33 +1848,33 @@
       },
       {
        "date": "2027-01-23",
-       "price": 926.25,
-       "destination": "ADD",
-       "destination_name": "أديس أبابا",
+       "price": 2433.75,
+       "destination": "NQZ",
+       "destination_name": "أستانا",
        "verified": false,
-       "ret": "2027-01-29",
-       "link": "https://www.aviasales.com/search/JED2301ADD29011?t=XY18006711001800679200000135JEDADD18012009001801209300000140ADDJED_e628566063a2e7195090d8f4f756f12b_20495&search_date=12122026&expected_price_uuid=01a26afc-dd66-8040-272b-d4887adfee46&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3PrcdAp6oWfA1E6YOkqkyw&expected_price_source=share&expected_price_currency=usd&expected_price=247",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjNqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTI5agUSA0FERHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-28",
+       "link": "https://www.aviasales.com/search/JED2301NQZ28011?t=DV18006756001800849600002780JEDSAWNQZ18010962001801200300001855NQZCITISTSAWJED_a9a7385c95f1bc901b8e939d8b58d67b_53548&search_date=11122026&expected_price_uuid=01a2649b-2fa8-8031-6523-dbf18f24e3f6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CPSHlEIXGRpxilmzOIqjgg&expected_price_source=share&expected_price_currency=usd&expected_price=649",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjNqBRIDSkVEcgUSA05RWhoaEgoyMDI3LTAxLTI4agUSA05RWnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-24",
-       "price": 5456.25,
-       "destination": "UIO",
-       "destination_name": "كيتو",
+       "price": 2115.0,
+       "destination": "SCO",
+       "destination_name": "أكتاو",
        "verified": false,
-       "ret": "2027-01-30",
-       "link": "https://www.aviasales.com/search/JED2401UIO30011?t=EY18007605001800920040003139JEDAUHJFKPTYUIO18013217401801524900002906UIOPTYJFKAUHJED_76d466dd29b20e52a7ece717e3eb9bb2_121146&search_date=14122026&expected_price_uuid=01a2768e-d377-8040-a48f-5133ba53f897&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_c--MXuN3uoC7CPS0ZKWDA&expected_price_source=share&expected_price_currency=usd&expected_price=1455",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjRqBRIDSkVEcgUSA1VJTxoaEgoyMDI3LTAxLTMwagUSA1VJT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-31",
+       "link": "https://www.aviasales.com/search/JED2401SCO31011?t=F318008079001800983100002800JEDISTSCO18013701001801448700001430SCOGYDISTSAWJED_a5dc314c591a706031f9472b1fadd961_47237&search_date=16122026&expected_price_uuid=01a28109-fd53-8031-68a1-56e064ff706f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UmeeSqwKqZfJtMEvzzwTBg&expected_price_source=share&expected_price_currency=usd&expected_price=564",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjRqBRIDSkVEcgUSA1NDTxoaEgoyMDI3LTAxLTMxagUSA1NDT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-25",
-       "price": 1455.0,
-       "destination": "HYD",
-       "destination_name": "حيدر أباد",
+       "price": 1552.5,
+       "destination": "LXR",
+       "destination_name": "الأقصر",
        "verified": false,
-       "ret": "2027-01-31",
-       "link": "https://www.aviasales.com/search/JED2501HYD31011?t=GF18008568001800939300001225JEDBAHHYD18013743001801407900000710HYDBAHJED_ad14a33a3d229e917824311065067988_31837&search_date=09122026&expected_price_uuid=01a25c00-913b-8030-ad34-c61b24b12401&static_fare_key=TY%7CP0%7CH1%7CL1_1_35%7CCH0%7CR0%7CTBC1&itinerary_key=e5yRe_pKD6yVy4xpJQEkYQ&expected_price_source=share&expected_price_currency=usd&expected_price=388",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjVqBRIDSkVEcgUSA0hZRBoaEgoyMDI3LTAxLTMxagUSA0hZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-28",
+       "link": "https://www.aviasales.com/search/JED2501LXR28011?t=MS18008592001800903900000805JEDCAILXR18011223001801188900001050LXRCAIJED_474a6846e80fbdbcf0a40e7713965b41_34305&search_date=11122026&expected_price_uuid=01a26576-1609-8040-2d4b-c59c9344eaa1&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=dO2ZV6vTX3K57cbITClKVg&expected_price_source=share&expected_price_currency=usd&expected_price=414",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjVqBRIDSkVEcgUSA0xYUhoaEgoyMDI3LTAxLTI4agUSA0xYUnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-26",
@@ -1898,13 +1898,13 @@
       },
       {
        "date": "2027-01-28",
-       "price": 3761.25,
-       "destination": "MSQ",
-       "destination_name": "مينسك",
+       "price": 911.25,
+       "destination": "ADD",
+       "destination_name": "أديس أبابا",
        "verified": false,
        "ret": "2027-02-04",
-       "link": "https://www.aviasales.com/search/JED2801MSQ04021?t=SV18011259001801222500001610JEDSVOMSQ18017808001801845300001075MSQGYDJED_60bda09acd5e4283451752d00e9e15b3_83237&search_date=15122026&expected_price_uuid=01a27b45-bf6f-8030-2437-d0edf3461013&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DKBhXHgy55zaDC_Q80t4Gg&expected_price_source=share&expected_price_currency=usd&expected_price=1003",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjhqBRIDSkVEcgUSA01TURoaEgoyMDI3LTAyLTA0agUSA01TUXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/JED2801ADD04021?t=XY18011031001801111200000135JEDADD18017412001801749600000140ADDJED_87138f15f6ca331d97a9e23a477b4ed6_20364&search_date=16122026&expected_price_uuid=01a27f91-2c1d-8040-2c27-4a9e00140bfa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tQ8gzzoBRrAoU-Y2lWmqhA&expected_price_source=share&expected_price_currency=usd&expected_price=243",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjhqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAyLTA0agUSA0FERHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-29",
@@ -1959,12 +1959,12 @@
       },
       {
        "date": "2027-02-02",
-       "price": 427.5,
+       "price": 438.75,
        "destination": "DMM",
        "destination_name": "الدمام",
        "verified": false,
        "ret": "2027-02-05",
-       "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318015732001801580100000115JEDDMM18018417001801850100000140DMMJED_44257169576ae3544695e3a2f8595b7a_9463&search_date=16122026&expected_price_uuid=01a27d01-d00c-8040-6686-011403247afc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AxBmtdB8qZtNpMgIwpSTKg&expected_price_source=share&expected_price_currency=usd&expected_price=114",
+       "link": "https://www.aviasales.com/search/JED0202DMM05021?t=F318016095001801616400000115JEDDMM18018678001801876200000140DMMJED_4d5c5c467c981074ea71d53b44517573_9815&search_date=17122026&expected_price_uuid=01a28228-2c83-8040-288b-97cfec1abfff&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9oIAw5suOW1wVkLKKSkaGw&expected_price_source=share&expected_price_currency=usd&expected_price=117",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0RNTRoaEgoyMDI3LTAyLTA1agUSA0RNTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
@@ -1989,23 +1989,33 @@
       },
       {
        "date": "2027-02-10",
-       "price": 1781.25,
+       "price": 1961.25,
+       "destination": "KTM",
+       "destination_name": "كاتماندو",
+       "verified": false,
+       "ret": "2027-02-17",
+       "link": "https://www.aviasales.com/search/JED1002KTM17021?t=G918022785001802335500000785JEDSHJKTM18029028001802944500000860KTMSHJJED_7552bc2361dd848df73332de80abeca7_43420&search_date=14122026&expected_price_uuid=01a272b7-0e0d-8040-6179-fd144278afe3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zDmC6hijXoiqoZ5HNlBm8A&expected_price_source=share&expected_price_currency=usd&expected_price=523",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDSkVEcgUSA0tUTRoaEgoyMDI3LTAyLTE3agUSA0tUTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-02-12",
+       "price": 937.5,
+       "destination": "IST",
+       "destination_name": "إسطنبول",
+       "verified": false,
+       "ret": "2027-02-19",
+       "link": "https://www.aviasales.com/search/JED1202IST19021?t=VF18024150001802429100000235JEDSAW18030762001803090300000235SAWJED_cbb22025bd82a220229d3068d53151ee_20979&search_date=16122026&expected_price_uuid=01a28061-8edb-8030-ecee-c28dea59cf17&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hT2X5DEclr7ZtEKChTbq5w&expected_price_source=share&expected_price_currency=usd&expected_price=250",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTJqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTAyLTE5agUSA1NBV3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-02-14",
+       "price": 1563.75,
        "destination": "BAK",
        "destination_name": "باكو",
        "verified": false,
-       "ret": "2027-02-17",
-       "link": "https://www.aviasales.com/search/JED1002BAK17021?t=TK18022263001802261700000530JEDISTGYD18029016001802934900000615GYDISTJED_362de0167f8a35d139d573485c415908_38987&search_date=09122026&expected_price_uuid=01a25bbe-c21e-8031-6708-d2a4b4e5e672&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tobxpoPBs0wn8irr0XqNOg&expected_price_source=share&expected_price_currency=usd&expected_price=475",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTE3agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2027-02-13",
-       "price": 1635.0,
-       "destination": "TBS",
-       "destination_name": "تبليسي",
-       "verified": false,
-       "ret": "2027-02-20",
-       "link": "https://www.aviasales.com/search/JED1302TBS20021?t=VF18025419001802660400001915JEDESBTBS18031005001803131700000580TBSESBJED_cf617cf7fbb0e0ecb75871e7d8a07d5e_35865&search_date=09122026&expected_price_uuid=01a25b75-c63a-8030-6054-5a5292bbf6c2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VoR2MyZj880EThmlzWzdow&expected_price_source=share&expected_price_currency=usd&expected_price=436",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTNqBRIDSkVEcgUSA1RCUxoaEgoyMDI3LTAyLTIwagUSA1RCU3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-02-21",
+       "link": "https://www.aviasales.com/search/JED1402BAK21021?t=XY18025869001802606400000265JEDGYD18032148001803227700000275GYDJED_1231f65d5ac0152b80e6c260d6451af1_34950&search_date=16122026&expected_price_uuid=01a28084-6046-8031-6339-099cb39b835f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MeHgcb6sv_RGFWoZJWduFw&expected_price_source=share&expected_price_currency=usd&expected_price=417",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTIxagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-15",
@@ -2049,23 +2059,13 @@
       },
       {
        "date": "2027-02-21",
-       "price": 2996.25,
-       "destination": "ZNZ",
-       "destination_name": "زنجبار",
+       "price": 1267.5,
+       "destination": "ASM",
+       "destination_name": "أسمرة",
        "verified": false,
-       "ret": "2027-02-27",
-       "link": "https://www.aviasales.com/search/JED2102ZNZ27021?t=EY18031890001803261600001210JEDAUHZNZ18037080001803745200000620ZNZAUHJED_e469a0342ca1e8d4a90a6d4e3016e095_66298&search_date=13122026&expected_price_uuid=01a27061-8202-8040-2d64-87a3e9825381&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CnektBVv_nzhLSV0h4DN1w&expected_price_source=share&expected_price_currency=usd&expected_price=799",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjFqBRIDSkVEcgUSA1pOWhoaEgoyMDI3LTAyLTI3agUSA1pOWnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2027-02-24",
-       "price": 1736.25,
-       "destination": "TBS",
-       "destination_name": "تبليسي",
-       "verified": false,
-       "ret": "2027-02-28",
-       "link": "https://www.aviasales.com/search/JED2402TBS28021?t=VF18034911001803524400000495JEDESBTBS18037887001803836400000855TBSSAWJED_7e3743c19c5e2873d35f4cc15387cb0c_38066&search_date=10122026&expected_price_uuid=01a25e2c-b780-8030-a5ad-495c69323b73&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jcoC9CDqZyeHzy8XmkkNwA&expected_price_source=share&expected_price_currency=usd&expected_price=463",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjRqBRIDSkVEcgUSA1RCUxoaEgoyMDI3LTAyLTI4agUSA1RCU3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-02-24",
+       "link": "https://www.aviasales.com/search/JED2102ASM24021?t=XY18031965001803201600000085JEDASM18034638001803469200000090ASMJED_d9e1492a5e4fb67512f21d9bdd7c9e3c_28299&search_date=17122026&expected_price_uuid=01a28268-1663-8030-2cd3-19464b85dad2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3O1NSWAUdeQPpDaaUE3taA&expected_price_source=share&expected_price_currency=usd&expected_price=338",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjFqBRIDSkVEcgUSA0FTTRoaEgoyMDI3LTAyLTI0agUSA0FTTXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-25",
@@ -2109,6 +2109,16 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDFqBRIDSkVEcgUSA0FIQhoaEgoyMDI3LTAzLTA0agUSA0FIQnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
+       "date": "2027-03-02",
+       "price": 1023.75,
+       "destination": "ULH",
+       "destination_name": "العلا",
+       "verified": false,
+       "ret": "2027-03-09",
+       "link": "https://www.aviasales.com/search/JED0203ULH09031?t=SV18039969001804001400000075JEDULH18046098001804614900000085ULHJED_cda11ec811b40e95fa59f32f1c5a618f_22874&search_date=17122026&expected_price_uuid=01a282e3-06f5-8030-e7da-f2b8986cbf57&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UhMu2VkI2G3vpWFSJacbSg&expected_price_source=share&expected_price_currency=usd&expected_price=273",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDJqBRIDSkVEcgUSA1VMSBoaEgoyMDI3LTAzLTA5agUSA1VMSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
        "date": "2027-03-04",
        "price": 2186.25,
        "destination": "HKT",
@@ -2130,23 +2140,13 @@
       },
       {
        "date": "2027-03-09",
-       "price": 3311.25,
-       "destination": "ZNZ",
-       "destination_name": "زنجبار",
+       "price": 1473.75,
+       "destination": "TZX",
+       "destination_name": "طرابزون",
        "verified": false,
-       "ret": "2027-03-12",
-       "link": "https://www.aviasales.com/search/JED0903ZNZ12031?t=EY18046200001804685700001095JEDAUHZNZ18048741001804934400001005ZNZAUHJED_fe51de066bc775daefdd2576dc6b02ad_72824&search_date=10122026&expected_price_uuid=01a26128-ae7a-8030-a19b-d32429aae260&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IP0rqYkLHlkPpAegYoPbMw&expected_price_source=share&expected_price_currency=usd&expected_price=883",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDSkVEcgUSA1pOWhoaEgoyMDI3LTAzLTEyagUSA1pOWnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2027-03-10",
-       "price": 1863.75,
-       "destination": "BAK",
-       "destination_name": "باكو",
-       "verified": false,
-       "ret": "2027-03-15",
-       "link": "https://www.aviasales.com/search/JED1003BAK15031?t=J218046905001804735200000685JEDESBGYD18050955001805110800000315GYDJED_297cc161a2b7ed708ad2ee4b2fffd2e2_41042&search_date=10122026&expected_price_uuid=01a25f64-eece-8030-2933-5f3c1914e9ca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GYlJZzCFSolH4eon6tlA2A&expected_price_source=share&expected_price_currency=usd&expected_price=497",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTBqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAzLTE1agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-03-16",
+       "link": "https://www.aviasales.com/search/JED0903TZX16031?t=VF18045723001804623600000855JEDESBTZX18051729001805228700000930TZXESBJED_8e280b267756e4f6fae2179575c7ab45_32948&search_date=16122026&expected_price_uuid=01a28085-5086-8040-2779-d00f863374a2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EjQndxeLoUUmxhJmT6FFnA&expected_price_source=share&expected_price_currency=usd&expected_price=393",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDSkVEcgUSA1RaWBoaEgoyMDI3LTAzLTE2agUSA1RaWHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-03-11",
@@ -2177,16 +2177,6 @@
        "ret": "2027-03-22",
        "link": "https://www.aviasales.com/search/JED1603BAH22031?t=EY18051669001805190000000385JEDAUHBAH18057123001805758500000770BAHAUHJED_0babc04392ce2f1c95c3d50aa6297359_21693&search_date=16122026&expected_price_uuid=01a27df7-0f5a-8031-280f-b6e405fdc5fe&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hm7ryDKTO2duWRbrWZf3hQ&expected_price_source=share&expected_price_currency=usd&expected_price=261",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTZqBRIDSkVEcgUSA0JBSBoaEgoyMDI3LTAzLTIyagUSA0JBSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2027-03-17",
-       "price": 2883.75,
-       "destination": "MRU",
-       "destination_name": "موريشيوس",
-       "verified": false,
-       "ret": "2027-03-24",
-       "link": "https://www.aviasales.com/search/JED1703MRU24031?t=AI18053232001805439300001875JEDBOMMRU18058788001806005700002175MRUBOMJED_2f07f03c5d342a87386389bb8f9baf35_63807&search_date=12122026&expected_price_uuid=01a26ad1-ac3b-8030-600d-9204d8fe02b8&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=Q1d0yJvOTR5lbdvdMenADg&expected_price_source=share&expected_price_currency=usd&expected_price=769",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTdqBRIDSkVEcgUSA01SVRoaEgoyMDI3LTAzLTI0agUSA01SVXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-03-18",
@@ -2250,14 +2240,14 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMDhqBRIDSkVEcgUSA1VMSBoaEgoyMDI3LTA0LTE1agUSA1VMSHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
-       "date": "2027-04-20",
-       "price": 975.0,
-       "destination": "IST",
-       "destination_name": "إسطنبول",
+       "date": "2027-04-18",
+       "price": 2107.5,
+       "destination": "SCO",
+       "destination_name": "أكتاو",
        "verified": false,
        "ret": "2027-04-25",
-       "link": "https://www.aviasales.com/search/JED2004IST25041?t=VF18081903001808204100000230JEDSAW18086679001808706900000650ISTATHJED_122a2b503c0af029d925c1951cd720a2_21630&search_date=13122026&expected_price_uuid=01a27127-1776-8031-2cf5-81bb5f6e164c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=80TD24Jw925kzX9sTkpp4g&expected_price_source=share&expected_price_currency=usd&expected_price=260",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMjBqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTA0LTI1agUSA1NBV3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/JED1804SCO25041?t=VF18080178001808190600002760JEDSAWSCO18086265001808706900001460SCOSAWISTATHJED_c84b6c00d1978150e18696a09003ed77_47070&search_date=16122026&expected_price_uuid=01a28116-f25d-8030-af53-e4c9efdd7b98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qtqQ6_tc0KJ2Hv-s_jrxgw&expected_price_source=share&expected_price_currency=usd&expected_price=562",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMThqBRIDSkVEcgUSA1NDTxoaEgoyMDI3LTA0LTI1agUSA1NDT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -2279,6 +2269,46 @@
        "ret": "2027-05-04",
        "link": "https://www.aviasales.com/search/JED0105AHB04051?t=F318092031001809207600000075JEDAHB18094725001809477300000080AHBJED_e2f183a419f977dc1f06f74e17784ab3_7699&search_date=13122026&expected_price_uuid=01a26dca-40ba-8030-2303-6f2bb0814d8c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HbhSc_Z_byERogLU0t2opQ&expected_price_source=share&expected_price_currency=usd&expected_price=93",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDFqBRIDSkVEcgUSA0FIQhoaEgoyMDI3LTA1LTA0agUSA0FIQnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-05",
+       "price": 1818.75,
+       "destination": "BAK",
+       "destination_name": "باكو",
+       "verified": false,
+       "ret": "2027-05-12",
+       "link": "https://www.aviasales.com/search/JED0505BAK12051?t=VF18094920001809530700000585JEDESBGYD18101349001810154400000385GYDKWIJED_fec1e1da57f7553e0eb8c72edbb14fac_40635&search_date=17122026&expected_price_uuid=01a28194-d3c4-8040-6237-12e0c99b81f6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8bmQNG2OqpX9yH-VZXtNXg&expected_price_source=share&expected_price_currency=usd&expected_price=485",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDVqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA1LTEyagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-09",
+       "price": 2062.5,
+       "destination": "SCO",
+       "destination_name": "أكتاو",
+       "verified": false,
+       "ret": "2027-05-16",
+       "link": "https://www.aviasales.com/search/JED0905SCO16051?t=VF18098304001810005000002790JEDSAWSCO18104409001810519500001430SCOSAWJED_ca4c00957a0df8b92e6721c6bbdd580c_46055&search_date=16122026&expected_price_uuid=01a28117-eb96-8031-2fb2-0a9637becc6f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8Kr5nuOoeiN8YLAyruoKzg&expected_price_source=share&expected_price_currency=usd&expected_price=550",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDlqBRIDSkVEcgUSA1NDTxoaEgoyMDI3LTA1LTE2agUSA1NDT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-16",
+       "price": 1893.75,
+       "destination": "SCO",
+       "destination_name": "أكتاو",
+       "verified": false,
+       "ret": "2027-05-23",
+       "link": "https://www.aviasales.com/search/JED1605SCO23051?t=VF18104370001810609800002760JEDSAWSCO18110457001811134500001600SCOSAWJED_1fd8fda5fab8d0e4874a7aae613596d3_42357&search_date=16122026&expected_price_uuid=01a28118-7e84-8030-ebba-efff6481d076&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ksITSNrTQDUT_vj1RGWa6Q&expected_price_source=share&expected_price_currency=usd&expected_price=505",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTZqBRIDSkVEcgUSA1NDTxoaEgoyMDI3LTA1LTIzagUSA1NDT3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-19",
+       "price": 922.5,
+       "destination": "IST",
+       "destination_name": "إسطنبول",
+       "verified": false,
+       "ret": "2027-05-23",
+       "link": "https://www.aviasales.com/search/JED1905IST23051?t=VF18106959001810709700000230JEDSAW18111102001811124300000235SAWJED_c26768aadd26e9f86b1b78343e384ed6_20574&search_date=16122026&expected_price_uuid=01a28080-924e-8030-6e52-d886efcb3683&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cjB0i0JmsZfccCsH2nXsqw&expected_price_source=share&expected_price_currency=usd&expected_price=246",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTlqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTA1LTIzagUSA1NBV3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -2589,13 +2619,17 @@
     {
      "d": "2026-12-16",
      "p": 348.75
+    },
+    {
+     "d": "2026-12-17",
+     "p": 348.75
     }
    ],
    "live_checked": 3,
    "live_errors": [
     "JED→AHB 2027-04-01: AttributeError: 'NoneType' object has no attribute 'text'",
-    "JED→DMM 2027-02-02: AttributeError: 'NoneType' object has no attribute 'text'",
-    "JED→TUU 2027-01-10: IndexError: list index out of range"
+    "JED→TUU 2027-01-10: IndexError: list index out of range",
+    "JED→DMM 2027-02-02: IndexError: list index out of range"
    ],
    "errors": []
   },
@@ -2689,7 +2723,7 @@
     "depart_label": "الأحد 20 ديسمبر 2026",
     "ret_label": "الأربعاء 30 ديسمبر 2026"
    },
-   "previous": 510.0,
+   "previous": 502.5,
    "all_time_low": 352.5,
    "top": [
     {
@@ -2868,44 +2902,44 @@
      "source": "aviasales",
      "origin": "JED",
      "destination": "MED",
-     "depart": "2026-12-28",
+     "depart": "2027-01-07",
      "price": 513.75,
-     "ret": "2027-01-08",
+     "ret": "2027-01-21",
      "origin_airport": "JED",
      "destination_airport": "MED",
      "airline": "SV",
-     "flight_number": "8004",
+     "flight_number": "1422",
      "transfers": 0,
      "return_transfers": 0,
-     "duration": 130,
-     "link": "https://www.aviasales.com/search/JED2812MED08011?t=SV17984610001798464600000060JEDMED17994363001799440500000070MEDJED_b8438f5465f809fb7d2282abe6d0c4f0_11210&search_date=09122026&expected_price_uuid=01a25c90-8456-8031-6576-5d080f884a79&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cN8tNYC-jhAUMn9SYTxgxQ&expected_price_source=share&expected_price_currency=usd&expected_price=137",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjhqBRIDSkVEcgUSA01FRBoaEgoyMDI3LTAxLTA4agUSA01FRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
+     "duration": 120,
+     "link": "https://www.aviasales.com/search/JED0701MED21011?t=SV17992935001799297100000060JEDMED18004956001800499200000060MEDJED_0267a12017b78bba2b48cdc2243e497b_11368&search_date=15122026&expected_price_uuid=01a27772-e154-8030-eb71-28e0ae25b567&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7VJXOsfG3T4nh2lR3583MQ&expected_price_source=share&expected_price_currency=usd&expected_price=137",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDdqBRIDSkVEcgUSA01FRBoaEgoyMDI3LTAxLTIxagUSA01FRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
      "compare_links": [
       {
        "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-medina/tickets-jed-med/?ddate=2026-12-28&rdate=2027-01-08&flighttype=d"
+       "url": "https://www.trip.com/flights/jeddah-to-medina/tickets-jed-med/?ddate=2027-01-07&rdate=2027-01-21&flighttype=d"
       },
       {
        "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/med/261228/270108/?adultsv2=2&cabinclass=economy"
+       "url": "https://www.skyscanner.net/transport/flights/jed/med/270107/270121/?adultsv2=2&cabinclass=economy"
       },
       {
        "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-MED/2026-12-28/2027-01-08?sort=price_a"
+       "url": "https://www.kayak.com/flights/JED-MED/2027-01-07/2027-01-21?sort=price_a"
       }
      ],
      "discount_name": null,
      "discount_price": null,
      "discount_for_alerts": false,
-     "stay": 11,
+     "stay": 14,
      "origin_name": "جدة",
      "destination_name": "المدينة المنورة",
      "airline_name": "السعودية",
      "stops": "مباشر",
-     "depart_label": "الاثنين 28 ديسمبر 2026",
-     "ret_label": "الجمعة 8 يناير 2027"
+     "depart_label": "الخميس 7 يناير 2027",
+     "ret_label": "الخميس 21 يناير 2027"
     },
     {
      "source": "aviasales",
@@ -2964,7 +2998,7 @@
      "transfers": 0,
      "return_transfers": 0,
      "duration": 160,
-     "link": "https://www.aviasales.com/search/DMM0901ELQ20011?t=XY17994837001799489100000090DMMELQ18004662001800470400000070ELQDMM_8dae20b43895ffaa11e2032ba37b79af_11986&search_date=16122026&expected_price_uuid=01a27eaa-caaf-8040-ae59-e013b7a0ee25&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lecnlo9vsVTinevtU0yGvA&expected_price_source=share&expected_price_currency=usd&expected_price=143",
+     "link": "https://www.aviasales.com/search/DMM0901ELQ20011?t=XY17994837001799489100000090DMMELQ18004662001800470400000070ELQDMM_8dae20b43895ffaa11e2032ba37b79af_11984&search_date=17122026&expected_price_uuid=01a28228-2ceb-8040-6f13-8ed5ca43824a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lecnlo9vsVTinevtU0yGvA&expected_price_source=share&expected_price_currency=usd&expected_price=143",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDlqBRIDRE1NcgUSA0VMURoaEgoyMDI3LTAxLTIwagUSA0VMUXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -3050,7 +3084,7 @@
      "transfers": 1,
      "return_transfers": 1,
      "duration": 1295,
-     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -3236,7 +3270,7 @@
      "transfers": 1,
      "return_transfers": 1,
      "duration": 1295,
-     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -3370,9 +3404,9 @@
      "source": "aviasales",
      "origin": "JED",
      "destination": "IST",
-     "depart": "2027-02-26",
-     "price": 903.75,
-     "ret": "2027-03-08",
+     "depart": "2027-03-22",
+     "price": 896.25,
+     "ret": "2027-03-30",
      "origin_airport": "JED",
      "destination_airport": "SAW",
      "airline": "VF",
@@ -3380,38 +3414,38 @@
      "transfers": 0,
      "return_transfers": 0,
      "duration": 470,
-     "link": "https://www.aviasales.com/search/JED2602IST08031?t=VF18036132001803627300000235JEDSAW18045450001804559100000235SAWJED_491424454871e568dbc45f2fd932da5b_19979&search_date=15122026&expected_price_uuid=01a27957-5427-8030-a507-9e5de817da00&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1l-7ELlxivzWf0Hka6xOKQ&expected_price_source=share&expected_price_currency=usd&expected_price=241",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjZqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTAzLTA4agUSA1NBV3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
+     "link": "https://www.aviasales.com/search/JED2203IST30031?t=VF18056868001805700900000235JEDSAW18063684001806382500000235SAWJED_9825d0b272a6af6f7f1af2ac77854f67_20011&search_date=16122026&expected_price_uuid=01a27fd7-b0f5-8030-eaef-db8a8ba32fda&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ySLkjeJbfSOMZcfPlTmxVg&expected_price_source=share&expected_price_currency=usd&expected_price=239",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjJqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTAzLTMwagUSA1NBV3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
      "compare_links": [
       {
        "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-istanbul/tickets-jed-saw/?ddate=2027-02-26&rdate=2027-03-08&flighttype=d"
+       "url": "https://www.trip.com/flights/jeddah-to-istanbul/tickets-jed-saw/?ddate=2027-03-22&rdate=2027-03-30&flighttype=d"
       },
       {
        "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/saw/270226/270308/?adultsv2=2&cabinclass=economy"
+       "url": "https://www.skyscanner.net/transport/flights/jed/saw/270322/270330/?adultsv2=2&cabinclass=economy"
       },
       {
        "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-SAW/2027-02-26/2027-03-08?sort=price_a"
+       "url": "https://www.kayak.com/flights/JED-SAW/2027-03-22/2027-03-30?sort=price_a"
       }
      ],
      "discount_name": null,
      "discount_price": null,
      "discount_for_alerts": false,
-     "stay": 10,
+     "stay": 8,
      "origin_name": "جدة",
      "destination_name": "إسطنبول",
      "airline_name": "VF",
      "stops": "مباشر",
-     "depart_label": "الجمعة 26 فبراير 2027",
-     "ret_label": "الاثنين 8 مارس 2027",
+     "depart_label": "الاثنين 22 مارس 2027",
+     "ret_label": "الثلاثاء 30 مارس 2027",
      "ref": {
       "missing": true,
       "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjZqBRIDUlVIcgUSA1NBVxoaEgoyMDI3LTAzLTA4agUSA1NBV3IFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
+      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjJqBRIDUlVIcgUSA1NBVxoaEgoyMDI3LTAzLTMwagUSA1NBV3IFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
      }
     },
     {
@@ -3563,7 +3597,7 @@
      "origin": "JED",
      "destination": "AUH",
      "depart": "2027-03-19",
-     "price": 971.25,
+     "price": 975.0,
      "ret": "2027-03-30",
      "origin_airport": "JED",
      "destination_airport": "AUH",
@@ -3572,7 +3606,7 @@
      "transfers": 0,
      "return_transfers": 0,
      "duration": 325,
-     "link": "https://www.aviasales.com/search/JED1903AUH30031?t=SV18054570001805469900000155JEDAUH18064239001806430500000170AUHJED_e57ae22bd7897603b3f964f2bce6fb58_21497&search_date=13122026&expected_price_uuid=01a270bd-97f3-8040-ad0a-94fb4a675fbd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DrPMGBLpb7ILPzVCPxNrCg&expected_price_source=share&expected_price_currency=usd&expected_price=259",
+     "link": "https://www.aviasales.com/search/JED1903AUH30031?t=SV18054570001805469900000155JEDAUH18064239001806430500000170AUHJED_e57ae22bd7897603b3f964f2bce6fb58_21791&search_date=17122026&expected_price_uuid=01a28297-f2c5-8031-2bfb-7375d8e6731d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DrPMGBLpb7ILPzVCPxNrCg&expected_price_source=share&expected_price_currency=usd&expected_price=260",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTlqBRIDSkVEcgUSA0FVSBoaEgoyMDI3LTAzLTMwagUSA0FVSHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -3604,54 +3638,6 @@
       "missing": true,
       "origin_name": "الرياض",
       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTlqBRIDUlVIcgUSA0FVSBoaEgoyMDI3LTAzLTMwagUSA0FVSHIFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
-     }
-    },
-    {
-     "source": "aviasales",
-     "origin": "JED",
-     "destination": "ULH",
-     "depart": "2027-03-19",
-     "price": 1031.25,
-     "ret": "2027-03-28",
-     "origin_airport": "JED",
-     "destination_airport": "ULH",
-     "airline": "SV",
-     "flight_number": "1630",
-     "transfers": 0,
-     "return_transfers": 0,
-     "duration": 155,
-     "link": "https://www.aviasales.com/search/JED1903ULH28031?t=SV18054669001805471400000075JEDULH18062436001806248400000080ULHJED_f7d0271fab720b9c68530f56ceba0f23_22852&search_date=12122026&expected_price_uuid=01a268f9-32d0-8030-2018-c54c4ebcdd0c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NwOg4R2wb7wcb7SUzyHeig&expected_price_source=share&expected_price_currency=usd&expected_price=275",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTlqBRIDSkVEcgUSA1VMSBoaEgoyMDI3LTAzLTI4agUSA1VMSHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-al-ula/tickets-jed-ulh/?ddate=2027-03-19&rdate=2027-03-28&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/ulh/270319/270328/?adultsv2=2&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-ULH/2027-03-19/2027-03-28?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 9,
-     "origin_name": "جدة",
-     "destination_name": "العلا",
-     "airline_name": "السعودية",
-     "stops": "مباشر",
-     "depart_label": "الجمعة 19 مارس 2027",
-     "ret_label": "الأحد 28 مارس 2027",
-     "ref": {
-      "missing": true,
-      "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTlqBRIDUlVIcgUSA1VMSBoaEgoyMDI3LTAzLTI4agUSA1VMSHIFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
      }
     },
     {
@@ -3701,6 +3687,54 @@
       "origin_name": "الرياض",
       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjBqBRIDUlVIcgUSA0FUWhoaEgoyMDI2LTEyLTI4agUSA0FUWnIFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
      }
+    },
+    {
+     "source": "aviasales",
+     "origin": "JED",
+     "destination": "ADD",
+     "depart": "2026-12-28",
+     "price": 1151.25,
+     "ret": "2027-01-07",
+     "origin_airport": "JED",
+     "destination_airport": "ADD",
+     "airline": "XY",
+     "flight_number": "685",
+     "transfers": 0,
+     "return_transfers": 0,
+     "duration": 275,
+     "link": "https://www.aviasales.com/search/JED2812ADD07011?t=XY17984247001798432800000135JEDADD17993220001799330400000140ADDJED_1f38d4f9bf531fce74c10b83d3dfb4ad_25476&search_date=12122026&expected_price_uuid=01a26a31-1bd4-8040-2b63-30e5ab86f59e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wRDoY57z-qf-8f1IJAva2g&expected_price_source=share&expected_price_currency=usd&expected_price=307",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjhqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTA3agUSA0FERHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR",
+     "verified": false,
+     "cached_price": null,
+     "compare_links": [
+      {
+       "name": "Trip.com",
+       "url": "https://www.trip.com/flights/jeddah-to-addis-ababa/tickets-jed-add/?ddate=2026-12-28&rdate=2027-01-07&flighttype=d"
+      },
+      {
+       "name": "Skyscanner",
+       "url": "https://www.skyscanner.net/transport/flights/jed/add/261228/270107/?adultsv2=2&cabinclass=economy"
+      },
+      {
+       "name": "Kayak",
+       "url": "https://www.kayak.com/flights/JED-ADD/2026-12-28/2027-01-07?sort=price_a"
+      }
+     ],
+     "discount_name": null,
+     "discount_price": null,
+     "discount_for_alerts": false,
+     "stay": 10,
+     "origin_name": "جدة",
+     "destination_name": "أديس أبابا",
+     "airline_name": "طيران ناس",
+     "stops": "مباشر",
+     "depart_label": "الاثنين 28 ديسمبر 2026",
+     "ret_label": "الخميس 7 يناير 2027",
+     "ref": {
+      "missing": true,
+      "origin_name": "الرياض",
+      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjhqBRIDUlVIcgUSA0FERBoaEgoyMDI3LTAxLTA3agUSA0FERHIFEgNSVUhCAgEBSAGYAQE=&hl=ar&curr=SAR"
+     }
     }
    ],
    "missing_destinations": [],
@@ -3710,34 +3744,24 @@
      "label": "ديسمبر 2026",
      "days": [
       {
-       "date": "2026-12-16",
-       "price": 2970.0,
-       "destination": "ASW",
-       "destination_name": "أسوان",
+       "date": "2026-12-17",
+       "price": 1803.75,
+       "destination": "ADD",
+       "destination_name": "أديس أبابا",
        "verified": false,
        "ret": "2026-12-31",
-       "link": "https://www.aviasales.com/search/DMM1612ASW31121?t=XY17974515001797488100000670DMMCAIASW17987220001798754100000475ASWCAIDMM_7a5f2e8c583aab34d390b99e558adc6b_65749&search_date=16122026&expected_price_uuid=01a27d69-705a-8040-2c88-29a4e13b677a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WffBYR_mdDtwMxjuC61qAQ&expected_price_source=share&expected_price_currency=usd&expected_price=792",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTZqBRIDRE1NcgUSA0FTVxoaEgoyMDI2LTEyLTMxagUSA0FTV3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2026-12-17",
-       "price": 1466.25,
-       "destination": "KHI",
-       "destination_name": "كراتشي",
-       "verified": false,
-       "ret": "2026-12-26",
-       "link": "https://www.aviasales.com/search/DMM1712KHI26121?t=9P17975202001797559500000535DMMSHJKHI17983293001798333800000195KHIDMM_4f5d9aed0a723b5f0842f5b76fdc3664_32151&search_date=09122026&expected_price_uuid=01a25ba0-2865-8031-252d-3fd6e4a4ed97&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jVazHVu_0fNddEglDmPoaA&expected_price_source=share&expected_price_currency=usd&expected_price=391",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTdqBRIDRE1NcgUSA0tISRoaEgoyMDI2LTEyLTI2agUSA0tISXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/JED1712ADD31121?t=FZ17975115001797566400000915JEDDXBADD17987493001798803900000910ADDDXBJED_3e26bbc96cc0d5a667d8d473252402e9_40033&search_date=14122026&expected_price_uuid=01a274d7-4820-8040-a766-fab3aa468cc4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xZ1c3CDdo_Pb8EIHN3ZzXQ&expected_price_source=share&expected_price_currency=usd&expected_price=481",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTdqBRIDSkVEcgUSA0FERBoaEgoyMDI2LTEyLTMxagUSA0FERHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-18",
-       "price": 2940.0,
-       "destination": "ALA",
-       "destination_name": "ألماتي",
+       "price": 1177.5,
+       "destination": "ATZ",
+       "destination_name": "أسيوط",
        "verified": false,
-       "ret": "2027-01-01",
-       "link": "https://www.aviasales.com/search/JED1812ALA01011?t=PC17975652001797692700002005JEDSAWISTCITALA17988336001798911600001420ALACITSAWJED_28b5b9588868c100349dab5a60b32bd3_64911&search_date=11122026&expected_price_uuid=01a264d7-2fe2-8030-612d-ae63932683cf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gsSdLhG57D2v17pOFW8iKA&expected_price_source=share&expected_price_currency=usd&expected_price=784",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMThqBRIDSkVEcgUSA0FMQRoaEgoyMDI3LTAxLTAxagUSA0FMQXIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2026-12-29",
+       "link": "https://www.aviasales.com/search/JED1812ATZ29121?t=SM17975589001797724200002815JEDHRGCAIATZ17985315001798541700000110ATZJED_6bbae2c9e5e671fee82d3a8c9bb9dc5c_26272&search_date=16122026&expected_price_uuid=01a27fc6-bd20-8040-2382-54c9353d245d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xQpKjw5CT8S7eu8a5TY8Ow&expected_price_source=share&expected_price_currency=usd&expected_price=314",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMThqBRIDSkVEcgUSA0FUWhoaEgoyMDI2LTEyLTI5agUSA0FUWnIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-19",
@@ -3831,13 +3855,13 @@
       },
       {
        "date": "2026-12-28",
-       "price": 513.75,
-       "destination": "MED",
-       "destination_name": "المدينة المنورة",
+       "price": 1151.25,
+       "destination": "ADD",
+       "destination_name": "أديس أبابا",
        "verified": false,
-       "ret": "2027-01-08",
-       "link": "https://www.aviasales.com/search/JED2812MED08011?t=SV17984610001798464600000060JEDMED17994363001799440500000070MEDJED_b8438f5465f809fb7d2282abe6d0c4f0_11210&search_date=09122026&expected_price_uuid=01a25c90-8456-8031-6576-5d080f884a79&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cN8tNYC-jhAUMn9SYTxgxQ&expected_price_source=share&expected_price_currency=usd&expected_price=137",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjhqBRIDSkVEcgUSA01FRBoaEgoyMDI3LTAxLTA4agUSA01FRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-01-07",
+       "link": "https://www.aviasales.com/search/JED2812ADD07011?t=XY17984247001798432800000135JEDADD17993220001799330400000140ADDJED_1f38d4f9bf531fce74c10b83d3dfb4ad_25476&search_date=12122026&expected_price_uuid=01a26a31-1bd4-8040-2b63-30e5ab86f59e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wRDoY57z-qf-8f1IJAva2g&expected_price_source=share&expected_price_currency=usd&expected_price=307",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjhqBRIDSkVEcgUSA0FERBoaEgoyMDI3LTAxLTA3agUSA0FERHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-29",
@@ -3892,12 +3916,12 @@
       },
       {
        "date": "2027-01-02",
-       "price": 1616.25,
+       "price": 1507.5,
        "destination": "TBS",
        "destination_name": "تبليسي",
        "verified": false,
        "ret": "2027-01-14",
-       "link": "https://www.aviasales.com/search/JED0201TBS14011?t=XY17988774001798895100000235JEDTBS17999373001800011100001290TBSKWIJED_62346ee317ceb707f2736c5fdadd34dd_35334&search_date=09122026&expected_price_uuid=01a25c41-205e-8031-6203-b09cb3b63376&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S5iI18X-ShrIGUfHRQC1YQ&expected_price_source=share&expected_price_currency=usd&expected_price=431",
+       "link": "https://www.aviasales.com/search/JED0201TBS14011?t=XY17988774001798895100000235JEDTBS17999466001799993400000840TBSSAWHRGJED_0b44c79eb48c06b21ab2648e34d8cee0_33366&search_date=15122026&expected_price_uuid=01a27adf-8951-8030-279e-4adce3c9d1e2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y5lQi_B8H08f1Fyv0tWOcg&expected_price_source=share&expected_price_currency=usd&expected_price=402",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDJqBRIDSkVEcgUSA1RCUxoaEgoyMDI3LTAxLTE0agUSA1RCU3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
@@ -3932,13 +3956,13 @@
       },
       {
        "date": "2027-01-06",
-       "price": 2478.75,
-       "destination": "MCX",
-       "destination_name": "ماخاك كالا",
+       "price": 1072.5,
+       "destination": "SSH",
+       "destination_name": "شرم الشيخ",
        "verified": false,
        "ret": "2027-01-16",
-       "link": "https://www.aviasales.com/search/JED0601MCX16011?t=VF17992155001799350800002255JEDESBSAWISTMCX18001038001800166200001040MCXISTSAWHRGJED_35d8b72c524fa8ff11901c33a7691790_54710&search_date=11122026&expected_price_uuid=01a26533-a1a3-8030-24db-88d39b121ffd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aL4IQR_WPBSC4o1EMPncQg&expected_price_source=share&expected_price_currency=usd&expected_price=661",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDSkVEcgUSA01DWBoaEgoyMDI3LTAxLTE2agUSA01DWHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/JED0601SSH16011?t=XY17992386001799244900000165JEDSSH18001119001800119100000060SSHJED_a9b7ed1f038f4799b247ed0bfb09f020_23939&search_date=16122026&expected_price_uuid=01a27fe6-06d8-8040-2ed5-7d8aa72496b7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iIFvNE-vhqOU5j_k6isg3w&expected_price_source=share&expected_price_currency=usd&expected_price=286",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDSkVEcgUSA1NTSBoaEgoyMDI3LTAxLTE2agUSA1NTSHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-07",
@@ -3967,7 +3991,7 @@
        "destination_name": "القصيم",
        "verified": false,
        "ret": "2027-01-20",
-       "link": "https://www.aviasales.com/search/DMM0901ELQ20011?t=XY17994837001799489100000090DMMELQ18004662001800470400000070ELQDMM_8dae20b43895ffaa11e2032ba37b79af_11986&search_date=16122026&expected_price_uuid=01a27eaa-caaf-8040-ae59-e013b7a0ee25&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lecnlo9vsVTinevtU0yGvA&expected_price_source=share&expected_price_currency=usd&expected_price=143",
+       "link": "https://www.aviasales.com/search/DMM0901ELQ20011?t=XY17994837001799489100000090DMMELQ18004662001800470400000070ELQDMM_8dae20b43895ffaa11e2032ba37b79af_11984&search_date=17122026&expected_price_uuid=01a28228-2ceb-8040-6f13-8ed5ca43824a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lecnlo9vsVTinevtU0yGvA&expected_price_source=share&expected_price_currency=usd&expected_price=143",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDlqBRIDRE1NcgUSA0VMURoaEgoyMDI3LTAxLTIwagUSA0VMUXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
@@ -3982,33 +4006,33 @@
       },
       {
        "date": "2027-01-11",
-       "price": 1980.0,
-       "destination": "TZX",
-       "destination_name": "طرابزون",
+       "price": 1162.5,
+       "destination": "IST",
+       "destination_name": "إسطنبول",
        "verified": false,
        "ret": "2027-01-20",
-       "link": "https://www.aviasales.com/search/JED1101TZX20011?t=PC17996907001799745900000920JEDESBTZX18004422001800504600001040TZXSAWJED_5d0de628134084f5ef2c80b40e4f4d95_43518&search_date=10122026&expected_price_uuid=01a261a4-6acf-8040-69bd-ac2d71481f7a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tTCUa20SMi3RzyCMPPMt5A&expected_price_source=share&expected_price_currency=usd&expected_price=528",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTFqBRIDSkVEcgUSA1RaWBoaEgoyMDI3LTAxLTIwagUSA1RaWHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/DMM1101IST20011?t=RJ17997012001799787900001445DMMAMMIST18004539001800475200000355ISTAMMDMM_1d5c6f828fd659e30d02940dfcb4c0d4_26017&search_date=17122026&expected_price_uuid=01a28228-dba1-8040-6d48-e04e20190e03&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=3W7Vcd5wv9AAAiYUoe7O_A&expected_price_source=share&expected_price_currency=usd&expected_price=310",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTFqBRIDRE1NcgUSA0lTVBoaEgoyMDI3LTAxLTIwagUSA0lTVHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-12",
-       "price": 2058.75,
-       "destination": "MUX",
-       "destination_name": "ملتان",
+       "price": 2028.75,
+       "destination": "TRV",
+       "destination_name": "تريفاندرم",
        "verified": false,
-       "ret": "2027-01-21",
-       "link": "https://www.aviasales.com/search/JED1201MUX21011?t=G917997555001799847900001420JEDMCTMUX18005277001800611700001520MUXSHJJED_9819805d103eb8f2d20790315286f226_45534&search_date=12122026&expected_price_uuid=01a26a2e-14ea-8030-29a3-a03a621db25b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nGAWeVadxW-3Epp7x1u0rQ&expected_price_source=share&expected_price_currency=usd&expected_price=549",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTJqBRIDSkVEcgUSA01VWBoaEgoyMDI3LTAxLTIxagUSA01VWHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-01-20",
+       "link": "https://www.aviasales.com/search/DMM1201TRV20011?t=G917997291001799778600000675DMMSHJTRV18004722001800504300000685TRVSHJDMM_3f45a660889567ac8512e80a97d5de11_45338&search_date=16122026&expected_price_uuid=01a280df-b80f-8040-a445-38e1d8ed554f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aCXvdF2KkTjNGq6Bupae5g&expected_price_source=share&expected_price_currency=usd&expected_price=541",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTJqBRIDRE1NcgUSA1RSVhoaEgoyMDI3LTAxLTIwagUSA1RSVnIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-14",
        "price": 1713.75,
-       "destination": "KRR",
-       "destination_name": "كراسنودار",
+       "destination": "MCX",
+       "destination_name": "ماخاك كالا",
        "verified": false,
-       "ret": "2027-01-30",
-       "link": "https://www.aviasales.com/search/DMM1401KRR30011?t=PC17998953001799938800000725DMMSAWISTKRR18013284001801360500000535KRRISTSAWDMM_31d0c23d55d2b8d5457bc1231a339e74_37890&search_date=15122026&expected_price_uuid=01a27b36-8a05-8031-6a23-0e0f6c443196&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YsTPnyrdnuMfxtD6F3WemA&expected_price_source=share&expected_price_currency=usd&expected_price=456",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTRqBRIDRE1NcgUSA0tSUhoaEgoyMDI3LTAxLTMwagUSA0tSUnIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-01-28",
+       "link": "https://www.aviasales.com/search/JED1401MCX28011?t=PC17999046001799955600000850JEDSAWISTMCX18011430001801275900002215MCXISTSAWJED_0952fc14116286821e7a2ac4413b890c_38320&search_date=16122026&expected_price_uuid=01a2809b-69b8-8030-6db7-8fc28f8cdf1d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V_6OvD_-BEeUdp-ZpL8ofg&expected_price_source=share&expected_price_currency=usd&expected_price=457",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTRqBRIDSkVEcgUSA01DWBoaEgoyMDI3LTAxLTI4agUSA01DWHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-15",
@@ -4039,6 +4063,16 @@
        "ret": "2027-01-25",
        "link": "https://www.aviasales.com/search/JED1701LXR25011?t=NE18001746001800177000000100JEDLXR18008355001800845100000100LXRJED_d8313b435024e7f84b50e86b5236d494_32421&search_date=11122026&expected_price_uuid=01a2666b-a7b5-8040-6fa3-58b07d6f66c9&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=wF6gdemw3Sz-yutkn8uWoQ&expected_price_source=share&expected_price_currency=usd&expected_price=392",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTdqBRIDSkVEcgUSA0xYUhoaEgoyMDI3LTAxLTI1agUSA0xYUnIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-01-18",
+       "price": 1278.75,
+       "destination": "HMB",
+       "destination_name": "سوهاج",
+       "verified": false,
+       "ret": "2027-02-01",
+       "link": "https://www.aviasales.com/search/DMM1801HMB01021?t=SM18003126001800345000000600DMMJEDHMB18014607001801473000000145HMBDMM_3b0416792d9cf95eeee2793c4ec47ead_28587&search_date=16122026&expected_price_uuid=01a27fef-6cc1-8040-6bda-8d3b99f0a6dc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7sxhXvQhl02n5yVjXN61Lw&expected_price_source=share&expected_price_currency=usd&expected_price=341",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMThqBRIDRE1NcgUSA0hNQhoaEgoyMDI3LTAyLTAxagUSA0hNQnIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-19",
@@ -4183,13 +4217,13 @@
       },
       {
        "date": "2027-02-02",
-       "price": 1488.75,
-       "destination": "ROM",
-       "destination_name": "روما",
+       "price": 1320.0,
+       "destination": "CCJ",
+       "destination_name": "كاليكوت",
        "verified": false,
-       "ret": "2027-02-16",
-       "link": "https://www.aviasales.com/search/JED0202ROM16021?t=SV18015606001801572600000320JEDFCO18027930001802816700000275FCOJED_372f03dade45a4a2c276aa15a3eeb097_32924&search_date=12122026&expected_price_uuid=01a26af0-df2a-8030-2a4c-b1151680e991&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6Z38YLZo_qYW8aSWxd4NnQ&expected_price_source=share&expected_price_currency=usd&expected_price=397",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDSkVEcgUSA0ZDTxoaEgoyMDI3LTAyLTE2agUSA0ZDT3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-02-14",
+       "link": "https://www.aviasales.com/search/DMM0202CCJ14021?t=XY18015690001801593900000265DMMCCJ18026133001802621700000290CCJDMM_41f5cc24a47704c8c5474ee257593473_29498&search_date=17122026&expected_price_uuid=01a28228-f5e2-8040-6e2e-ee2aa908569a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5u8f_kdgsmQaazFUa1kq1w&expected_price_source=share&expected_price_currency=usd&expected_price=352",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDRE1NcgUSA0NDShoaEgoyMDI3LTAyLTE0agUSA0NDSnIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-04",
@@ -4253,13 +4287,13 @@
       },
       {
        "date": "2027-02-10",
-       "price": 1822.5,
-       "destination": "LON",
-       "destination_name": "لندن",
+       "price": 1672.5,
+       "destination": "TBS",
+       "destination_name": "تبليسي",
        "verified": false,
-       "ret": "2027-02-24",
-       "link": "https://www.aviasales.com/search/DMM1002LON24021?t=TO18022440001802295900001045DMMCAIMRSLGW18034629001803521100000790STNBERSAWDMM_56eeda03953defecf9d7593d42e734b0_40355&search_date=15122026&expected_price_uuid=01a27ad4-420f-8040-67bd-16c5fd1c9335&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CLclbnp9uo8v-zIjfsUM0Q&expected_price_source=share&expected_price_currency=usd&expected_price=486",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDRE1NcgUSA0xHVxoaEgoyMDI3LTAyLTI0agUSA0xHV3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-02-21",
+       "link": "https://www.aviasales.com/search/DMM1002TBS21021?t=G918022347001802276700000640DMMSHJTBS18032316001803269100000685TBSSHJDMM_fab45e51a64dcd0ad2f8558c69e05d86_37402&search_date=16122026&expected_price_uuid=01a28026-761b-8030-241e-fe4379e87d7d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=I3VqJANHjt7REFDmY0OP3A&expected_price_source=share&expected_price_currency=usd&expected_price=446",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDRE1NcgUSA1RCUxoaEgoyMDI3LTAyLTIxagUSA1RCU3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-13",
@@ -4278,18 +4312,28 @@
        "destination_name": "جنيف",
        "verified": false,
        "ret": "2027-02-22",
-       "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+       "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-15",
-       "price": 1905.0,
-       "destination": "MOW",
-       "destination_name": "موسكو",
+       "price": 1672.5,
+       "destination": "TBS",
+       "destination_name": "تبليسي",
        "verified": false,
-       "ret": "2027-02-25",
-       "link": "https://www.aviasales.com/search/JED1502MOW25021?t=DP18026718001802737500001095JEDSAWISTVKO18035334001803614400001350VKOESBJED_5f99fbe64bf63cbf04f5378eb56770f6_42272&search_date=14122026&expected_price_uuid=01a27610-0cf1-8030-edf1-026687e9de06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0BLbICirPSslAFg6Vv3_pQ&expected_price_source=share&expected_price_currency=usd&expected_price=508",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTVqBRIDSkVEcgUSA1ZLTxoaEgoyMDI3LTAyLTI1agUSA1ZLT3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-02-26",
+       "link": "https://www.aviasales.com/search/DMM1502TBS26021?t=G918026667001802710200000665DMMSHJTBS18036636001803701100000685TBSSHJDMM_7d5b096d851e82852677d9f79329af68_37403&search_date=16122026&expected_price_uuid=01a27ff2-dd5d-8030-26bd-e9dd0ddda6e1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1yRBs5Pn5aIMJZFzYy8Aww&expected_price_source=share&expected_price_currency=usd&expected_price=446",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTVqBRIDRE1NcgUSA1RCUxoaEgoyMDI3LTAyLTI2agUSA1RCU3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-02-16",
+       "price": 1485.0,
+       "destination": "TBS",
+       "destination_name": "تبليسي",
+       "verified": false,
+       "ret": "2027-02-28",
+       "link": "https://www.aviasales.com/search/DMM1602TBS28021?t=PC18027438001802799000000860DMMSAWTBS18038364001803873900000685TBSSHJDMM_0f7049b7d672def105a3f46ff2ddd8d2_33202&search_date=16122026&expected_price_uuid=01a2802b-225a-8031-23d7-4bc08d5fccda&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M-X61gTO0LhzFD3mOda2bQ&expected_price_source=share&expected_price_currency=usd&expected_price=396",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTZqBRIDRE1NcgUSA1RCUxoaEgoyMDI3LTAyLTI4agUSA1RCU3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-17",
@@ -4353,23 +4397,23 @@
       },
       {
        "date": "2027-02-24",
-       "price": 1811.25,
-       "destination": "CMN",
-       "destination_name": "الدار البيضاء",
+       "price": 2366.25,
+       "destination": "MCX",
+       "destination_name": "ماخاك كالا",
        "verified": false,
-       "ret": "2027-03-08",
-       "link": "https://www.aviasales.com/search/JED2402CMN08031?t=EY18034482001803537300001665JEDAUHCMN18044940001804588800001400CMNAUHJED_aab937cbe12bb9d445f4dd51518654a9_39747&search_date=09122026&expected_price_uuid=01a25b90-6cfa-8040-a1b6-2bedcb15dae8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ef16_9lL_1Mbm-sINbDuMA&expected_price_source=share&expected_price_currency=usd&expected_price=483",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjRqBRIDSkVEcgUSA0NNThoaEgoyMDI3LTAzLTA4agUSA0NNTnIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-05",
+       "link": "https://www.aviasales.com/search/JED2402MCX05031?t=VF18034404001803490800000840JEDSAWISTMCX18042624001804352700001505MCXSVOVKOESBJED_0a20c26f766ecffeef1d44337ea67325_52394&search_date=15122026&expected_price_uuid=01a27b85-1ffb-8031-61ff-14c352edd175&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LRNQjlR61QAzA-oGmqODPw&expected_price_source=share&expected_price_currency=usd&expected_price=631",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjRqBRIDSkVEcgUSA01DWBoaEgoyMDI3LTAzLTA1agUSA01DWHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-25",
-       "price": 907.5,
-       "destination": "MED",
-       "destination_name": "المدينة المنورة",
+       "price": 1605.0,
+       "destination": "BAK",
+       "destination_name": "باكو",
        "verified": false,
-       "ret": "2027-03-11",
-       "link": "https://www.aviasales.com/search/DMM2502MED11031?t=XY18035958001803604200000140DMMMED18047925001804798800000105MEDDMM_a3412d8155479203f794d85c01816047_19893&search_date=10122026&expected_price_uuid=01a25ee0-3f80-8030-228b-4b8cc4b4acd7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RnvXjp3nCL2pZNvV-Icy5Q&expected_price_source=share&expected_price_currency=usd&expected_price=242",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjVqBRIDRE1NcgUSA01FRBoaEgoyMDI3LTAzLTExagUSA01FRHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-13",
+       "link": "https://www.aviasales.com/search/JED2502BAK13031?t=PC18035214001803555000000500JEDSAWGYD18049170001804991100001295GYDSAWJED_d343fb04babbd8c1851354531689972a_35537&search_date=15122026&expected_price_uuid=01a27bbe-3aec-8031-6e3e-aad5ab297d33&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PjErTwxPs1hBMvw4RsIKBA&expected_price_source=share&expected_price_currency=usd&expected_price=428",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjVqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAzLTEzagUSA0dZRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-26",
@@ -4383,23 +4427,23 @@
       },
       {
        "date": "2027-02-27",
-       "price": 2253.75,
-       "destination": "CIT",
-       "destination_name": "شيمكنت",
+       "price": 2362.5,
+       "destination": "CMN",
+       "destination_name": "الدار البيضاء",
        "verified": false,
        "ret": "2027-03-12",
-       "link": "https://www.aviasales.com/search/JED2702CIT12031?t=DV18037059001803870300002620JEDSAWCIT18048642001804992600002260CITISTATHJED_2e3641bd9ea487ce0c8b95fc65426241_49576&search_date=10122026&expected_price_uuid=01a26179-eb4c-8031-62f0-c509ef6263ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L-S4aelnO2o5E1Okmy9TJQ&expected_price_source=share&expected_price_currency=usd&expected_price=601",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjdqBRIDSkVEcgUSA0NJVBoaEgoyMDI3LTAzLTEyagUSA0NJVHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "link": "https://www.aviasales.com/search/DMM2702CMN12031?t=QR18037032001803733200000680DMMDOHCMN18048180001804899600001180CMNBRUCRLSAWDMM_63895f7c16d0f82216a8145fddb7e702_52180&search_date=11122026&expected_price_uuid=01a26631-15b3-8040-2c86-abc9de58fbe4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R3-S5m8-V4Qrw3zSDGj52w&expected_price_source=share&expected_price_currency=usd&expected_price=630",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjdqBRIDRE1NcgUSA0NNThoaEgoyMDI3LTAzLTEyagUSA0NNTnIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-28",
-       "price": 2171.25,
-       "destination": "ALA",
-       "destination_name": "ألماتي",
+       "price": 1256.25,
+       "destination": "TBS",
+       "destination_name": "تبليسي",
        "verified": false,
-       "ret": "2027-03-12",
-       "link": "https://www.aviasales.com/search/JED2802ALA12031?t=AI18037926001803873900001235JEDSAWALA18048207001804863600000835ALADELJED_d13c246c2c993ac0bf01f84c46bb74fa_47761&search_date=10122026&expected_price_uuid=01a2617a-b370-8030-2341-2514fd5fb0b5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-X-YOKv5opMpuRhIupFqOA&expected_price_source=share&expected_price_currency=usd&expected_price=579",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjhqBRIDSkVEcgUSA0FMQRoaEgoyMDI3LTAzLTEyagUSA0FMQXIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-10",
+       "link": "https://www.aviasales.com/search/DMM2802TBS10031?t=PC18037827001803828600000705DMMSAWTBS18046953001804730700000650TBSSAWDMM_0a3ccd754411e88707edc642785a8bc7_28078&search_date=16122026&expected_price_uuid=01a27ff3-d100-8031-68af-79a2237a3a09&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XHDQfbquoKinV4vNxIezDg&expected_price_source=share&expected_price_currency=usd&expected_price=335",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMjhqBRIDRE1NcgUSA1RCUxoaEgoyMDI3LTAzLTEwagUSA1RCU3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -4414,13 +4458,13 @@
      "days": [
       {
        "date": "2027-03-01",
-       "price": 2201.25,
-       "destination": "ALA",
-       "destination_name": "ألماتي",
+       "price": 1886.25,
+       "destination": "MOW",
+       "destination_name": "موسكو",
        "verified": false,
-       "ret": "2027-03-11",
-       "link": "https://www.aviasales.com/search/JED0103ALA11031?t=VF18038790001803962400001270JEDSAWALA18047517001804784700000670ALAESBJED_44d2d22c41c7321f6a4227bd78f3ab3a_48774&search_date=14122026&expected_price_uuid=01a27329-1ff2-8030-a779-593723853cb0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JI_LLdO4j0mn79xpssVMvg&expected_price_source=share&expected_price_currency=usd&expected_price=587",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDFqBRIDSkVEcgUSA0FMQRoaEgoyMDI3LTAzLTExagUSA0FMQXIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-10",
+       "link": "https://www.aviasales.com/search/JED0103MOW10031?t=VF18039243001803961800000625JEDESBVKO18046566001804737600001350VKOESBJED_2cb902f090b6a1dbe8deb226cd59f232_42181&search_date=16122026&expected_price_uuid=01a28061-8d18-8030-26f7-96f44b341682&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=NSd6HFgYan0-db8RfSYzZA&expected_price_source=share&expected_price_currency=usd&expected_price=503",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDFqBRIDSkVEcgUSA1ZLTxoaEgoyMDI3LTAzLTEwagUSA1ZLT3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-03-02",
@@ -4473,6 +4517,16 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDdqBRIDRE1NcgUSA1RCUxoaEgoyMDI3LTAzLTE1agUSA1RCU3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
+       "date": "2027-03-08",
+       "price": 1886.25,
+       "destination": "MUX",
+       "destination_name": "ملتان",
+       "verified": false,
+       "ret": "2027-03-19",
+       "link": "https://www.aviasales.com/search/DMM0803MUX19031?t=FZ18045375001804609200001075DMMDXBMUX18054597001805528100001260MUXDXBDMM_5ce47cc751f83c9dceca57bae600f7b6_42183&search_date=17122026&expected_price_uuid=01a28275-cdd4-8030-6fde-ff8ff8595d80&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LBuKBg3Xjs3wwYKK9AAoBw&expected_price_source=share&expected_price_currency=usd&expected_price=503",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDhqBRIDRE1NcgUSA01VWBoaEgoyMDI3LTAzLTE5agUSA01VWHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
        "date": "2027-03-09",
        "price": 5752.5,
        "destination": "AKL",
@@ -4483,34 +4537,24 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDSkVEcgUSA0FLTBoaEgoyMDI3LTAzLTE4agUSA0FLTHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
-       "date": "2027-03-11",
-       "price": 2066.25,
-       "destination": "LHE",
-       "destination_name": "لاهور",
-       "verified": false,
-       "ret": "2027-03-26",
-       "link": "https://www.aviasales.com/search/DMM1103LHE26031?t=XY18048000001804843200000600DMMISBLHE18060960001806117300000475LHEKHIDMM_4f8e99cdcf292d66039f3e804b313a87_45351&search_date=09122026&expected_price_uuid=01a25b4b-e413-8030-6ea6-40d3a12d3448&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KzcAh-wCLmkojACXrGwWmw&expected_price_source=share&expected_price_currency=usd&expected_price=551",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTFqBRIDRE1NcgUSA0xIRRoaEgoyMDI3LTAzLTI2agUSA0xIRXIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
-      },
-      {
        "date": "2027-03-13",
-       "price": 1556.25,
+       "price": 1226.25,
        "destination": "MUX",
        "destination_name": "ملتان",
        "verified": false,
        "ret": "2027-03-27",
-       "link": "https://www.aviasales.com/search/DMM1303MUX27031?t=EK18049785001805041200000925DMMDXBMUX18061680001806201600000680MUXDXBDMM_589afae1e3be70c35d5e30e57b68414f_34399&search_date=13122026&expected_price_uuid=01a26d90-d124-8040-67c9-b11f9faee0cc&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=BWjd-xXVSAD_uE4mtQN3Ow&expected_price_source=share&expected_price_currency=usd&expected_price=415",
+       "link": "https://www.aviasales.com/search/DMM1303MUX27031?t=FZ18049695001805041200001075DMMDXBMUX18061680001806219000000970MUXDXBDMM_ba8e179440982e0cebc3517ed6989a99_27388&search_date=17122026&expected_price_uuid=01a2822a-7acc-8040-a71c-38d0c2934ea7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LpGsn4MvW5NbIHmPg6h0Qg&expected_price_source=share&expected_price_currency=usd&expected_price=327",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTNqBRIDRE1NcgUSA01VWBoaEgoyMDI3LTAzLTI3agUSA01VWHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-03-14",
-       "price": 2385.0,
-       "destination": "JKT",
-       "destination_name": "جاكرتا",
+       "price": 1556.25,
+       "destination": "BKK",
+       "destination_name": "بانكوك",
        "verified": false,
-       "ret": "2027-03-23",
-       "link": "https://www.aviasales.com/search/DMM1403JKT23031?t=EY18049989001805055600000705DMMAUHCGK18058440001805899500001165CGKAUHDMM_290829a22de8ceb1ad3a98d4773f2500_52842&search_date=13122026&expected_price_uuid=01a27095-4062-8040-65bd-db51af0a9088&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_dQHBNzPx0iL5Pr83GWmBA&expected_price_source=share&expected_price_currency=usd&expected_price=636",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTRqBRIDRE1NcgUSA0NHSxoaEgoyMDI3LTAzLTIzagUSA0NHS3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-22",
+       "link": "https://www.aviasales.com/search/DMM1403BKK22031?t=AI18050673001805117700000600DMMBOMBKK18057267001805754900000710BKKBOMDMM_87a0047276e5a35349ec6f237c5060b0_34748&search_date=16122026&expected_price_uuid=01a27f6a-cf31-8040-6559-563d65ac2601&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH1%7CR1%7CTBC1&itinerary_key=3WxzG2zAcHgXOaMnhbQvuQ&expected_price_source=share&expected_price_currency=usd&expected_price=415",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTRqBRIDRE1NcgUSA0JLSxoaEgoyMDI3LTAzLTIyagUSA0JLS3IFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-03-15",
@@ -4574,13 +4618,33 @@
       },
       {
        "date": "2027-03-22",
-       "price": 2118.75,
-       "destination": "NYC",
-       "destination_name": "نيويورك",
+       "price": 896.25,
+       "destination": "IST",
+       "destination_name": "إسطنبول",
        "verified": false,
-       "ret": "2027-04-02",
-       "link": "https://www.aviasales.com/search/JED2203NYC02041?t=RJ18057492001805822100001635JEDAMMJFK18066972001806781200000980JFKAMMJED_d2d4f3b23133cf93e226872c574f882a_47025&search_date=16122026&expected_price_uuid=01a27e49-5816-8030-a4fc-e81dcbc1b44b&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SDOwr5XzjMZne5kpXPe4Lw&expected_price_source=share&expected_price_currency=usd&expected_price=565",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjJqBRIDSkVEcgUSA0pGSxoaEgoyMDI3LTA0LTAyagUSA0pGS3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+       "ret": "2027-03-30",
+       "link": "https://www.aviasales.com/search/JED2203IST30031?t=VF18056868001805700900000235JEDSAW18063684001806382500000235SAWJED_9825d0b272a6af6f7f1af2ac77854f67_20011&search_date=16122026&expected_price_uuid=01a27fd7-b0f5-8030-eaef-db8a8ba32fda&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ySLkjeJbfSOMZcfPlTmxVg&expected_price_source=share&expected_price_currency=usd&expected_price=239",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjJqBRIDSkVEcgUSA1NBVxoaEgoyMDI3LTAzLTMwagUSA1NBV3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-03-26",
+       "price": 2028.75,
+       "destination": "TZX",
+       "destination_name": "طرابزون",
+       "verified": false,
+       "ret": "2027-04-09",
+       "link": "https://www.aviasales.com/search/DMM2603TZX09041?t=VF18060264001806071100000745DMMJEDSAWTZX18072633001807317300000900TZXESBCAIDMM_7365b123fe2e1da586b2cf89f7737d7e_45375&search_date=17122026&expected_price_uuid=01a282a9-bbfa-8040-2692-726e0bdf1ee3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zZI0_TlHTaip0qg5riMFmQ&expected_price_source=share&expected_price_currency=usd&expected_price=541",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjZqBRIDRE1NcgUSA1RaWBoaEgoyMDI3LTA0LTA5agUSA1RaWHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-03-28",
+       "price": 1635.0,
+       "destination": "TZX",
+       "destination_name": "طرابزون",
+       "verified": false,
+       "ret": "2027-04-08",
+       "link": "https://www.aviasales.com/search/DMM2803TZX08041?t=PC18062358001806283200000790DMMJEDESBTZX18071760001807236000001000TZXSAWDMM_3bf7144167edc2d2f1f0129020efc05e_36534&search_date=17122026&expected_price_uuid=01a282be-d84e-8040-6d79-f9932271be82&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZAw8p2WUHiPqdJTIS_ZNZQ&expected_price_source=share&expected_price_currency=usd&expected_price=436",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMjhqBRIDRE1NcgUSA1RaWBoaEgoyMDI3LTA0LTA4agUSA1RaWHIFEgNETU1CAgEBSAGYAQE=&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -4682,16 +4746,6 @@
        "ret": "2027-04-24",
        "link": "https://www.aviasales.com/search/JED1604BAK24041?t=KU18078432001807883700000615JEDKWIGYD18085797001808599200000385GYDKWIJED_44f4c5f4fe7eda4b76311cf2c20b2404_33343&search_date=14122026&expected_price_uuid=01a275a1-104a-8030-ad93-7c147969bd53&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HjO6YEw6DXlWns3d73RYAg&expected_price_source=share&expected_price_currency=usd&expected_price=401",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMTZqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA0LTI0agUSA0dZRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
-      },
-      {
-       "date": "2027-04-19",
-       "price": 2808.75,
-       "destination": "LED",
-       "destination_name": "سانت بطرسبرغ",
-       "verified": false,
-       "ret": "2027-04-27",
-       "link": "https://www.aviasales.com/search/JED1904LED27041?t=VF18081165001808185800001155JEDSAWLED18087912001808879700001475LEDSAWISTATHJED_28a76d8a6fcab4acc2422454fca0ddf9_61652&search_date=09122026&expected_price_uuid=01a25b8b-746a-8030-ae6d-59e0dbe63750&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JLu6ErwhRWGqjqg52dPxqw&expected_price_source=share&expected_price_currency=usd&expected_price=749",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMTlqBRIDSkVEcgUSA0xFRBoaEgoyMDI3LTA0LTI3agUSA0xFRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
        "date": "2027-04-28",
@@ -4806,12 +4860,12 @@
       },
       {
        "date": "2027-05-15",
-       "price": 2812.5,
+       "price": 2797.5,
        "destination": "DPS",
        "destination_name": "بالي",
        "verified": false,
        "ret": "2027-05-30",
-       "link": "https://www.aviasales.com/search/JED1505DPS30051?t=WY18103899001810492200001405JEDMCTKULDPS18116823001811738700001240DPSKULMCTJED_16c7aa0b3b0a9023ff4dc5be8d2281ba_62375&search_date=15122026&expected_price_uuid=01a27aa7-bf88-8030-2e05-6694422b0bc6&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR0%7CTBC1&itinerary_key=mxoV81FGii4fLDIaEDBhhA&expected_price_source=share&expected_price_currency=usd&expected_price=750",
+       "link": "https://www.aviasales.com/search/JED1505DPS30051?t=WY18103899001810492200001405JEDMCTKULDPS18116823001811738700001240DPSKULMCTJED_16c7aa0b3b0a9023ff4dc5be8d2281ba_62541&search_date=16122026&expected_price_uuid=01a2806c-3cb0-8031-22ef-75b0cb5c7b2a&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR0%7CTBC1&itinerary_key=mxoV81FGii4fLDIaEDBhhA&expected_price_source=share&expected_price_currency=usd&expected_price=746",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTVqBRIDSkVEcgUSA0RQUxoaEgoyMDI3LTA1LTMwagUSA0RQU3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       },
       {
@@ -4823,6 +4877,16 @@
        "ret": "2027-05-30",
        "link": "https://www.aviasales.com/search/JED1605DPS30051?t=SV18104325001810513200001045JEDCGKDPS18117096001811743800000870DPSCGKJED_2eade9a52bf976d9f190ce674446903f_65104&search_date=14122026&expected_price_uuid=01a27623-0f97-8030-ec17-0633d781cc11&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=twIpG2gmn0pYSfrZTrAOjA&expected_price_source=share&expected_price_currency=usd&expected_price=782",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTZqBRIDSkVEcgUSA0RQUxoaEgoyMDI3LTA1LTMwagUSA0RQU3IFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-25",
+       "price": 3836.25,
+       "destination": "LED",
+       "destination_name": "سانت بطرسبرغ",
+       "verified": false,
+       "ret": "2027-06-06",
+       "link": "https://www.aviasales.com/search/JED2505LED06061?t=VF18112356001811291400000930JEDCAISAWLED18122940001812331200000620LEDSAWJED_8a50b87fb5a2f93c0d4e0065cc192bb7_85703&search_date=16122026&expected_price_uuid=01a27f7e-8ead-8030-66d4-d8bb83c8bb2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7JqgqLadh2D3sLWGVFe1Ew&expected_price_source=share&expected_price_currency=usd&expected_price=1023",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMjVqBRIDSkVEcgUSA0xFRBoaEgoyMDI3LTA2LTA2agUSA0xFRHIFEgNKRURCAgEBSAGYAQE=&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -5113,12 +5177,16 @@
     {
      "d": "2026-12-16",
      "p": 502.5
+    },
+    {
+     "d": "2026-12-17",
+     "p": 502.5
     }
    ],
    "live_checked": 3,
    "live_errors": [
-    "JED→MED 2026-12-20: IndexError: list index out of range",
-    "JED→ELQ 2027-01-23: IndexError: list index out of range",
+    "JED→MED 2026-12-20: AttributeError: 'NoneType' object has no attribute 'text'",
+    "JED→ELQ 2027-01-23: AttributeError: 'NoneType' object has no attribute 'text'",
     "DMM→GVA 2027-02-14: IndexError: list index out of range"
    ],
    "errors": []
@@ -5205,7 +5273,7 @@
     "transfers": 1,
     "return_transfers": 1,
     "duration": 1295,
-    "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+    "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR",
     "verified": false,
     "cached_price": null,
@@ -5234,8 +5302,8 @@
     "depart_label": "الأحد 14 فبراير 2027",
     "ret_label": "الاثنين 22 فبراير 2027"
    },
-   "previous": 1342.5,
-   "all_time_low": 1181.25,
+   "previous": 588.75,
+   "all_time_low": 588.75,
    "top": [
     {
      "source": "aviasales",
@@ -5251,7 +5319,7 @@
      "transfers": 1,
      "return_transfers": 1,
      "duration": 1295,
-     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -5454,49 +5522,6 @@
     },
     {
      "source": "aviasales",
-     "origin": "DMM",
-     "destination": "PRG",
-     "depart": "2026-12-19",
-     "price": 1443.75,
-     "ret": "2026-12-30",
-     "origin_airport": "DMM",
-     "destination_airport": "PRG",
-     "airline": "PC",
-     "flight_number": "613",
-     "transfers": 1,
-     "return_transfers": 1,
-     "duration": 1375,
-     "link": "https://www.aviasales.com/search/DMM1912PRG30121?t=PC17976459001797686400000795DMMSAWPRG17986407001798682700000580PRGSAWDMM_327af8870d3f7890fb98a2ceb6ddc4ca_31573&search_date=09122026&expected_price_uuid=01a25cea-afba-8040-a048-ea7b4d36a200&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IAGWXQsZE38-iOeLJSpDHA&expected_price_source=share&expected_price_currency=usd&expected_price=385",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTlqBRIDRE1NcgUSA1BSRxoaEgoyMDI2LTEyLTMwagUSA1BSR3IFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/dammam-to-prague/tickets-dmm-prg/?ddate=2026-12-19&rdate=2026-12-30&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/dmm/prg/261219/261230/?adultsv2=1&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/DMM-PRG/2026-12-19/2026-12-30?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 11,
-     "origin_name": "الدمام",
-     "destination_name": "براغ",
-     "airline_name": "بيغاسوس",
-     "stops": "توقف واحد",
-     "depart_label": "السبت 19 ديسمبر 2026",
-     "ret_label": "الأربعاء 30 ديسمبر 2026"
-    },
-    {
-     "source": "aviasales",
      "origin": "JED",
      "destination": "SJJ",
      "depart": "2027-01-13",
@@ -5580,6 +5605,49 @@
      "stops": "توقف واحد",
      "depart_label": "الجمعة 16 أبريل 2027",
      "ret_label": "السبت 24 أبريل 2027"
+    },
+    {
+     "source": "aviasales",
+     "origin": "JED",
+     "destination": "BAK",
+     "depart": "2027-02-12",
+     "price": 1533.75,
+     "ret": "2027-02-19",
+     "origin_airport": "JED",
+     "destination_airport": "GYD",
+     "airline": "XY",
+     "flight_number": "627",
+     "transfers": 0,
+     "return_transfers": 1,
+     "duration": 1075,
+     "link": "https://www.aviasales.com/search/JED1202GYD19021?t=XY18024141001802433600000265JEDGYD18030405001803085500000810GYDSAWJED_752d80f20c2ce827488f42ecb4c75eb3_34274&search_date=17122026&expected_price_uuid=01a28229-25ea-8040-6e9a-ea2c7b4c2c93&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u3IAUzOJ_dOwxY441EiiOg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=409",
+     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTJqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTE5agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
+     "verified": false,
+     "cached_price": null,
+     "compare_links": [
+      {
+       "name": "Trip.com",
+       "url": "https://www.trip.com/flights/jeddah-to-baku/tickets-jed-gyd/?ddate=2027-02-12&rdate=2027-02-19&flighttype=d"
+      },
+      {
+       "name": "Skyscanner",
+       "url": "https://www.skyscanner.net/transport/flights/jed/gyd/270212/270219/?adultsv2=1&cabinclass=economy"
+      },
+      {
+       "name": "Kayak",
+       "url": "https://www.kayak.com/flights/JED-GYD/2027-02-12/2027-02-19?sort=price_a"
+      }
+     ],
+     "discount_name": null,
+     "discount_price": null,
+     "discount_for_alerts": false,
+     "stay": 7,
+     "origin_name": "جدة",
+     "destination_name": "باكو",
+     "airline_name": "طيران ناس",
+     "stops": "مباشر",
+     "depart_label": "الجمعة 12 فبراير 2027",
+     "ret_label": "الجمعة 19 فبراير 2027"
     },
     {
      "source": "aviasales",
@@ -5685,7 +5753,7 @@
      "transfers": 1,
      "return_transfers": 1,
      "duration": 1295,
-     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+     "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR",
      "verified": false,
      "cached_price": null,
@@ -6246,59 +6314,12 @@
       "origin_name": "الرياض",
       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDUlVIcgUSA01VQxoaEgoyMDI3LTAxLTE0agUSA01VQ3IFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
      }
-    },
-    {
-     "source": "aviasales",
-     "origin": "JED",
-     "destination": "SZG",
-     "depart": "2026-12-16",
-     "price": 5542.5,
-     "ret": "2026-12-20",
-     "origin_airport": "JED",
-     "destination_airport": "SZG",
-     "airline": "TK",
-     "flight_number": "127",
-     "transfers": 1,
-     "return_transfers": 1,
-     "duration": 1805,
-     "link": "https://www.aviasales.com/search/JED1612SZG20121?t=TK17974518001797496800000870JEDISTSZG17977941001797857400000935SZGISTJED_c534e0b071453b8b2401802058df1ddd_122624&search_date=13122026&expected_price_uuid=01a26d0b-8b19-8040-2962-25e56fa0f6f7&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=vwPqNj169Fc4FdWILHhbQA&expected_price_source=share&expected_price_currency=usd&expected_price=1478",
-     "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTZqBRIDSkVEcgUSA1NaRxoaEgoyMDI2LTEyLTIwagUSA1NaR3IFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
-     "verified": false,
-     "cached_price": null,
-     "compare_links": [
-      {
-       "name": "Trip.com",
-       "url": "https://www.trip.com/flights/jeddah-to-salzburg/tickets-jed-szg/?ddate=2026-12-16&rdate=2026-12-20&flighttype=d"
-      },
-      {
-       "name": "Skyscanner",
-       "url": "https://www.skyscanner.net/transport/flights/jed/szg/261216/261220/?adultsv2=1&cabinclass=economy"
-      },
-      {
-       "name": "Kayak",
-       "url": "https://www.kayak.com/flights/JED-SZG/2026-12-16/2026-12-20?sort=price_a"
-      }
-     ],
-     "discount_name": null,
-     "discount_price": null,
-     "discount_for_alerts": false,
-     "stay": 4,
-     "origin_name": "جدة",
-     "destination_name": "سالزبورغ",
-     "airline_name": "التركية",
-     "stops": "توقف واحد",
-     "depart_label": "الأربعاء 16 ديسمبر 2026",
-     "ret_label": "الأحد 20 ديسمبر 2026",
-     "ref": {
-      "missing": true,
-      "origin_name": "الرياض",
-      "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTZqBRIDUlVIcgUSA1NaRxoaEgoyMDI2LTEyLTIwagUSA1NaR3IFEgNSVUhCAQFIAZgBAQ==&hl=ar&curr=SAR"
-     }
     }
    ],
    "missing_destinations": [
     "كراكوف",
     "باكو",
+    "سالزبورغ",
     "زغرب"
    ],
    "calendar": [
@@ -6307,14 +6328,14 @@
      "label": "ديسمبر 2026",
      "days": [
       {
-       "date": "2026-12-16",
-       "price": 2842.5,
-       "destination": "VIE",
-       "destination_name": "فيينا",
+       "date": "2026-12-17",
+       "price": 2433.75,
+       "destination": "BAK",
+       "destination_name": "باكو",
        "verified": false,
-       "ret": "2026-12-20",
-       "link": "https://www.aviasales.com/search/JED1612VIE20121?t=EY17974545001797489300000700JEDAUHVIE17977806001797848700001015VIECAIJED_772bfc73cfc2994eb14caf33102ebb65_62207&search_date=10122026&expected_price_uuid=01a25d92-38ee-8040-a1aa-096dcc5f2f9b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WaATqGi5g6dcUYq-ZIUHZQ&expected_price_source=share&expected_price_currency=usd&expected_price=758",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTZqBRIDSkVEcgUSA1ZJRRoaEgoyMDI2LTEyLTIwagUSA1ZJRXIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2026-12-24",
+       "link": "https://www.aviasales.com/search/JED1712GYD24121?t=TK17975154001797559800000680JEDISTGYD17980857001798116600000575GYDISTJED_2abb51ef032cce5c8e5fafb9b26b4886_54411&search_date=17122026&expected_price_uuid=01a28196-2051-8040-abcf-96dca2110c50&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=-n5gWiZzhLWmpnBHhhZ_cg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=649",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTdqBRIDSkVEcgUSA0dZRBoaEgoyMDI2LTEyLTI0agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-18",
@@ -6328,13 +6349,13 @@
       },
       {
        "date": "2026-12-19",
-       "price": 1443.75,
-       "destination": "PRG",
-       "destination_name": "براغ",
+       "price": 1781.25,
+       "destination": "BAK",
+       "destination_name": "باكو",
        "verified": false,
-       "ret": "2026-12-30",
-       "link": "https://www.aviasales.com/search/DMM1912PRG30121?t=PC17976459001797686400000795DMMSAWPRG17986407001798682700000580PRGSAWDMM_327af8870d3f7890fb98a2ceb6ddc4ca_31573&search_date=09122026&expected_price_uuid=01a25cea-afba-8040-a048-ea7b4d36a200&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IAGWXQsZE38-iOeLJSpDHA&expected_price_source=share&expected_price_currency=usd&expected_price=385",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTlqBRIDRE1NcgUSA1BSRxoaEgoyMDI2LTEyLTMwagUSA1BSR3IFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-01",
+       "link": "https://www.aviasales.com/search/JED1912GYD01011?t=XY17976621001797681600000265JEDGYD17988084001798821300000275GYDJED_1fc01f8b8071e3f1b3d694cb88e3e356_39342&search_date=11122026&expected_price_uuid=01a266b4-d923-8031-24b0-99cccb8f6091&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k6JOTkO-e7UO1csdqkwmow&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=475",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTlqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAxLTAxagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2026-12-20",
@@ -6459,13 +6480,13 @@
      "days": [
       {
        "date": "2027-01-01",
-       "price": 1897.5,
+       "price": 1852.5,
        "destination": "BAK",
        "destination_name": "باكو",
        "verified": false,
-       "ret": "2027-01-04",
-       "link": "https://www.aviasales.com/search/JED0101GYD04011?t=XY17987853001798804800000265JEDGYD17990805001799180700001730GYDESBJED_59777a22b23e1a12629bc196d1f56f24_42115&search_date=15122026&expected_price_uuid=01a278f7-6811-8030-e4ea-0f5ff2bebea0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4jQKJHieANLR2N_BnpzRw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=506",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDFqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAxLTA0agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-08",
+       "link": "https://www.aviasales.com/search/JED0101GYD08011?t=XY17987853001798804800000265JEDGYD17994261001799514300001530GYDESBJED_f19fdfeef84494f0883f8d962b6875fc_41421&search_date=17122026&expected_price_uuid=01a28275-2063-8040-6a3e-eeaefe272e38&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ul4QBfLfAiKWAF0MUqUFTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=494",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDFqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAxLTA4agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-02",
@@ -6489,13 +6510,13 @@
       },
       {
        "date": "2027-01-05",
-       "price": 1980.0,
-       "destination": "PRG",
-       "destination_name": "براغ",
+       "price": 1983.75,
+       "destination": "BAK",
+       "destination_name": "باكو",
        "verified": false,
-       "ret": "2027-01-15",
-       "link": "https://www.aviasales.com/search/DMM0501PRG15011?t=PC17991150001799154900000785DMMSAWPRG18000231001800061200000515PRGSAWDMM_172a9802d830c85d8be73deb4ef2744e_43325&search_date=10122026&expected_price_uuid=01a25dc2-760b-8040-236c-dac9fd794dca&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LJNh-jZk06DzSO-tuEK0cw&expected_price_source=share&expected_price_currency=usd&expected_price=528",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDVqBRIDRE1NcgUSA1BSRxoaEgoyMDI3LTAxLTE1agUSA1BSR3IFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-01-10",
+       "link": "https://www.aviasales.com/search/JED0501GYD10011?t=XY17991846001799249700001025JEDESBGYD17995860001799598900000275GYDJED_a6b20e63cf9a6a1b4d7dcac022fedd41_43897&search_date=12122026&expected_price_uuid=01a26bb5-d243-8030-6bda-d75ebbc4a610&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=87hc3SYqobaXqxXatyfKuA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=529",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDVqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAxLTEwagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-01-06",
@@ -6519,12 +6540,12 @@
       },
       {
        "date": "2027-01-08",
-       "price": 2223.75,
+       "price": 2227.5,
        "destination": "BAK",
        "destination_name": "باكو",
        "verified": false,
        "ret": "2027-01-15",
-       "link": "https://www.aviasales.com/search/JED0801GYD15011?t=G917994045001799496000001465JEDSHJGYD18000306001800093300001105GYDSHJJED_00b9e40e9e66dea3c61d3f6581ce7362_49210&search_date=13122026&expected_price_uuid=01a26ea5-1202-8040-aaa3-159ae81b9d61&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LXDBpD9qWpqJaZbcFjIQGg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=593",
+       "link": "https://www.aviasales.com/search/JED0801GYD15011?t=G917994045001799496000001465JEDSHJGYD18000237001800064200000735GYDDOHJED_602a0427641b249e513215c7adf1775d_49779&search_date=17122026&expected_price_uuid=01a28275-bde2-8040-2ff1-dc44dc77156c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q7iCCnIxY2dX_P1ADlXIHw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=594",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDhqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAxLTE1agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
@@ -6709,24 +6730,14 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDhqBRIDSkVEcgUSA01BRBoaEgoyMDI3LTAyLTE2agUSA01BRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
-       "date": "2027-02-10",
-       "price": 1781.25,
-       "destination": "BAK",
-       "destination_name": "باكو",
-       "verified": false,
-       "ret": "2027-02-17",
-       "link": "https://www.aviasales.com/search/JED1002GYD17021?t=TK18022263001802261700000530JEDISTGYD18029016001802934900000615GYDISTJED_362de0167f8a35d139d573485c415908_38987&search_date=09122026&expected_price_uuid=01a25bbe-c21e-8031-6708-d2a4b4e5e672&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tobxpoPBs0wn8irr0XqNOg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=475",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTE3agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
        "date": "2027-02-12",
-       "price": 1781.25,
+       "price": 1533.75,
        "destination": "BAK",
        "destination_name": "باكو",
        "verified": false,
-       "ret": "2027-02-20",
-       "link": "https://www.aviasales.com/search/JED1202GYD20021?t=TK18023991001802434500000530JEDISTGYD18031608001803194100000615GYDISTJED_dea8e44f6efa8aff31293c94bc7c1722_39118&search_date=10122026&expected_price_uuid=01a260f3-d296-8030-62a7-700ec181d3ef&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=6S4nzReFjXRZBYELLa0rLA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=475",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTJqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTIwagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+       "ret": "2027-02-19",
+       "link": "https://www.aviasales.com/search/JED1202GYD19021?t=XY18024141001802433600000265JEDGYD18030405001803085500000810GYDSAWJED_752d80f20c2ce827488f42ecb4c75eb3_34274&search_date=17122026&expected_price_uuid=01a28229-25ea-8040-6e9a-ea2c7b4c2c93&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u3IAUzOJ_dOwxY441EiiOg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=409",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTJqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAyLTE5agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-02-13",
@@ -6745,7 +6756,7 @@
        "destination_name": "جنيف",
        "verified": false,
        "ret": "2027-02-22",
-       "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
+       "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13169&search_date=16122026&expected_price_uuid=01a2800e-1209-8030-2c33-41b51c18fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
@@ -6870,16 +6881,6 @@
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTdqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTAzLTI4agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
-       "date": "2027-03-19",
-       "price": 2426.25,
-       "destination": "BUD",
-       "destination_name": "بودابست",
-       "verified": false,
-       "ret": "2027-03-26",
-       "link": "https://www.aviasales.com/search/DMM1903BUD26031?t=PC18054231001805465700000830DMMSAWBUD18060738001806109200000470BUDSAWDMM_9ac81cd76bc8e4b2eca2b274ff9fbfc7_53105&search_date=09122026&expected_price_uuid=01a25ba5-5ff4-8030-6ca6-ee7b8b6d775e&static_fare_key=TY%7CP0%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=-5ducHmjGR7rkNcCBer-Iw&expected_price_source=share&expected_price_currency=usd&expected_price=647",
-       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMTlqBRIDRE1NcgUSA0JVRBoaEgoyMDI3LTAzLTI2agUSA0JVRHIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR"
-      },
-      {
        "date": "2027-03-21",
        "price": 2148.75,
        "destination": "JKT",
@@ -6919,6 +6920,16 @@
        "ret": "2027-04-24",
        "link": "https://www.aviasales.com/search/JED1604GYD24041?t=KU18078432001807883700000615JEDKWIGYD18085797001808599200000385GYDKWIJED_44f4c5f4fe7eda4b76311cf2c20b2404_33343&search_date=14122026&expected_price_uuid=01a275a1-104a-8030-ad93-7c147969bd53&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HjO6YEw6DXlWns3d73RYAg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=401",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMTZqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA0LTI0agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-04-26",
+       "price": 2366.25,
+       "destination": "BAK",
+       "destination_name": "باكو",
+       "verified": false,
+       "ret": "2027-05-02",
+       "link": "https://www.aviasales.com/search/JED2604GYD02051?t=G918087072001808745300000575JEDKWIGYD18092580001809300300000765GYDSHJDMMJED_5999545d3b38a04678237c8ce9a98710_52862&search_date=17122026&expected_price_uuid=01a28194-2057-8040-2796-0a9ea52bd5ac&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QWGcE5Gxu7LQ9Ph3cAZ2iw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=631",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMjZqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA1LTAyagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       }
      ],
      "cheapest": {
@@ -6940,6 +6951,16 @@
        "ret": "2027-05-04",
        "link": "https://www.aviasales.com/search/JED0105GYD04051?t=A318091464001809224700001245JEDESBGYD18094071001809484500001350GYDSAWISTATHJED_bd8894de8cc0fa791ecf3b18f3422919_50436&search_date=15122026&expected_price_uuid=01a278ed-e8f3-8031-6eb8-c333a51808e6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UOUcLC9Z7JVFeclzIW8GxQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=606",
        "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDFqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA1LTA0agUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
+      },
+      {
+       "date": "2027-05-05",
+       "price": 1818.75,
+       "destination": "BAK",
+       "destination_name": "باكو",
+       "verified": false,
+       "ret": "2027-05-12",
+       "link": "https://www.aviasales.com/search/JED0505GYD12051?t=VF18094920001809530700000585JEDESBGYD18101349001810154400000385GYDKWIJED_fec1e1da57f7553e0eb8c72edbb14fac_40635&search_date=17122026&expected_price_uuid=01a28194-d3c4-8040-6237-12e0c99b81f6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8bmQNG2OqpX9yH-VZXtNXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=485",
+       "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDVqBRIDSkVEcgUSA0dZRBoaEgoyMDI3LTA1LTEyagUSA0dZRHIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR"
       },
       {
        "date": "2027-05-07",
@@ -6973,9 +6994,9 @@
       }
      ],
      "cheapest": {
-      "date": "2027-05-07",
-      "label": "الجمعة 7 مايو 2027",
-      "price": 2122.5
+      "date": "2027-05-05",
+      "label": "الأربعاء 5 مايو 2027",
+      "price": 1818.75
      }
     },
     {
@@ -7270,252 +7291,250 @@
     {
      "d": "2026-12-16",
      "p": 588.75
+    },
+    {
+     "d": "2026-12-17",
+     "p": 588.75
     }
    ],
    "live_checked": 3,
    "live_errors": [
     "DMM→GVA 2027-02-14: AttributeError: 'NoneType' object has no attribute 'text'",
     "JED→BUD 2026-12-24: AttributeError: 'NoneType' object has no attribute 'text'",
-    "DMM→MAD 2027-01-24: IndexError: list index out of range"
+    "DMM→MAD 2027-01-24: AttributeError: 'NoneType' object has no attribute 'text'"
    ],
    "errors": []
   }
  ],
  "alerts": [
   {
-   "kind": "deal",
-   "watch": "مدن أوروبا وآسيا",
+   "kind": "threshold",
+   "watch": "أي وجهة من الرياض أو جدة",
    "offer": {
     "source": "aviasales",
-    "origin": "DMM",
-    "destination": "GVA",
-    "depart": "2027-02-14",
-    "price": 588.75,
-    "ret": "2027-02-22",
-    "origin_airport": "DMM",
-    "destination_airport": "GVA",
-    "airline": "PC",
-    "flight_number": "613",
-    "transfers": 1,
-    "return_transfers": 1,
-    "duration": 1295,
-    "link": "https://www.aviasales.com/search/DMM1402GVA22021?t=PC18025731001802610900000750DMMSAWGVA18033057001803345600000545GVASAWDMM_9183a2964ef62b93c6d486015fea6252_13065&search_date=15122026&expected_price_uuid=01a27ae5-d38c-8030-e902-73cbdb318e5a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y-kqZS1fKvpLmLOb2zQYkw&expected_price_source=share&expected_price_currency=usd&expected_price=157",
-    "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTRqBRIDRE1NcgUSA0dWQRoaEgoyMDI3LTAyLTIyagUSA0dWQXIFEgNETU1CAQFIAZgBAQ==&hl=ar&curr=SAR",
+    "origin": "JED",
+    "destination": "AHB",
+    "depart": "2027-04-01",
+    "price": 348.75,
+    "ret": "2027-04-04",
+    "origin_airport": "JED",
+    "destination_airport": "AHB",
+    "airline": "F3",
+    "flight_number": "345",
+    "transfers": 0,
+    "return_transfers": 0,
+    "duration": 155,
+    "link": "https://www.aviasales.com/search/JED0104AHB04041?t=F318066147001806619200000075JEDAHB18068223001806827100000080AHBJED_3f5d4b5f40cec2fa3fd8ce7b3d10ff99_7699&search_date=13122026&expected_price_uuid=01a26dc2-fe77-8031-2659-09a369e35293&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z4tMoluiT-ff_d7nwqO8Pw&expected_price_source=share&expected_price_currency=usd&expected_price=93",
+    "google_link": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMDFqBRIDSkVEcgUSA0FIQhoaEgoyMDI3LTA0LTA0agUSA0FIQnIFEgNKRURCAQFIAZgBAQ==&hl=ar&curr=SAR",
     "verified": false,
     "cached_price": null,
     "compare_links": [
      {
       "name": "Trip.com",
-      "url": "https://www.trip.com/flights/dammam-to-geneva/tickets-dmm-gva/?ddate=2027-02-14&rdate=2027-02-22&flighttype=d"
+      "url": "https://www.trip.com/flights/jeddah-to-abha/tickets-jed-ahb/?ddate=2027-04-01&rdate=2027-04-04&flighttype=d"
      },
      {
       "name": "Skyscanner",
-      "url": "https://www.skyscanner.net/transport/flights/dmm/gva/270214/270222/?adultsv2=1&cabinclass=economy"
+      "url": "https://www.skyscanner.net/transport/flights/jed/ahb/270401/270404/?adultsv2=1&cabinclass=economy"
      },
      {
       "name": "Kayak",
-      "url": "https://www.kayak.com/flights/DMM-GVA/2027-02-14/2027-02-22?sort=price_a"
+      "url": "https://www.kayak.com/flights/JED-AHB/2027-04-01/2027-04-04?sort=price_a"
      }
     ],
     "discount_name": null,
     "discount_price": null,
     "discount_for_alerts": false,
-    "stay": 8,
-    "origin_name": "الدمام",
-    "destination_name": "جنيف",
-    "airline_name": "بيغاسوس",
-    "stops": "توقف واحد",
-    "depart_label": "الأحد 14 فبراير 2027",
-    "ret_label": "الاثنين 22 فبراير 2027"
+    "stay": 3,
+    "origin_name": "جدة",
+    "destination_name": "أبها",
+    "airline_name": "طيران أديل",
+    "stops": "مباشر",
+    "depart_label": "الخميس 1 أبريل 2027",
+    "ret_label": "الأحد 4 أبريل 2027"
    },
-   "baseline": 1308.75,
-   "drop": 55
+   "limit": 800.0,
+   "baseline": 418.5,
+   "drop": 17
   }
  ],
  "deals": {
   "special": [
    {
-    "id": "bbee2b9c770e19b6df0ebaf443e9c872",
-    "origin": "DMM",
-    "destination": "MED",
-    "airline": "4P",
-    "airline_title": "Air Arabia Dammam",
-    "depart": "2026-12-31",
-    "ret": null,
-    "price": 213.75,
-    "title": "Flight deals from Dammam to Medina",
-    "link": "https://www.aviasales.com/search/DMM3112MED1?t=4P17987217001798729500000130DMMMED_bbee2b9c770e19b6df0ebaf443e9c872_4764&search_date=16122026&expected_price_uuid=01a27eac-fc6b-8031-24ea-566598ee48bf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wgHUGPLwts4E4XdZF2C23w&expected_price_source=share&expected_price_currency=usd&expected_price=57",
-    "origin_name": "الدمام",
-    "destination_name": "المدينة المنورة",
-    "relevant": true
-   },
-   {
-    "id": "d6165b9e2ed8fb5360f75eb727de2870",
+    "id": "6a4cef1cd94737953b2c579b58a83f9d",
     "origin": "JED",
-    "destination": "AUH",
-    "airline": "XY",
-    "airline_title": "Flynas",
-    "depart": "2027-02-11",
-    "ret": null,
-    "price": 393.75,
-    "title": "Flight deals from Jeddah to Abu Dhabi",
-    "link": "https://www.aviasales.com/search/JED1102AUH1?t=XY18023502001802363700000165JEDAUH_d6165b9e2ed8fb5360f75eb727de2870_8766&search_date=16122026&expected_price_uuid=01a27e78-ea01-8031-2a69-426022eec4e5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qqLWO47d71RjusHaX5U7jQ&expected_price_source=share&expected_price_currency=usd&expected_price=105",
-    "origin_name": "جدة",
-    "destination_name": "أبوظبي",
-    "relevant": true
-   },
-   {
-    "id": "e2454330597aa77f4fd1525376908021",
-    "origin": "JED",
-    "destination": "IST",
-    "airline": "VF",
-    "airline_title": "Ajet",
-    "depart": "2027-03-18",
-    "ret": null,
-    "price": 408.75,
-    "title": "Flight deals from Jeddah to Istanbul",
-    "link": "https://www.aviasales.com/search/JED1803IST1?t=VF18053490001805363100000235JEDSAW_e2454330597aa77f4fd1525376908021_9104&search_date=16122026&expected_price_uuid=01a27edf-4815-8031-21e1-48189abac130&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tdVjehjaVDXtIpv46_Lhnw&expected_price_source=share&expected_price_currency=usd&expected_price=109",
-    "origin_name": "جدة",
-    "destination_name": "إسطنبول",
-    "relevant": true
-   },
-   {
-    "id": "a8a47a18a391f7632cb912cfca66b943",
-    "origin": "JED",
-    "destination": "HRG",
-    "airline": "SM",
-    "airline_title": "Air Cairo",
-    "depart": "2027-01-11",
+    "destination": "MIL",
+    "airline": "W4",
+    "airline_title": "Wizz Air Malta",
+    "depart": "2027-04-02",
     "ret": null,
     "price": 412.5,
-    "title": "Flight deals from Jeddah to Hurghada",
-    "link": "https://www.aviasales.com/search/JED1101HRG1?t=SM17996298001799632200000100JEDHRG_a8a47a18a391f7632cb912cfca66b943_9197&search_date=16122026&expected_price_uuid=01a27e03-81fd-8031-6199-8cf6ddb4c89d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=q585RH694BZEMFK65Teopw&expected_price_source=share&expected_price_currency=usd&expected_price=110",
+    "title": "Flight deals from Jeddah to Milan",
+    "link": "https://www.aviasales.com/search/JED0204MIL1?t=W418066948001806711600000340JEDMXP_6a4cef1cd94737953b2c579b58a83f9d_9191&search_date=17122026&expected_price_uuid=01a28329-becc-8030-ec13-4f525cfb19c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DId5FYPLRyC4BgSjQOlX7A&expected_price_source=share&expected_price_currency=usd&expected_price=110",
     "origin_name": "جدة",
-    "destination_name": "الغردقة",
+    "destination_name": "ميلانو",
     "relevant": true
    },
    {
-    "id": "bf5b5150062097a40c8d3ea9a442fb6b",
-    "origin": "DMM",
-    "destination": "IST",
-    "airline": "PC",
-    "airline_title": "Pegasus Airlines",
-    "depart": "2027-01-23",
-    "ret": null,
-    "price": 502.5,
-    "title": "Flight deals from Dammam to Istanbul",
-    "link": "https://www.aviasales.com/search/DMM2301IST1?t=PC18006699001800685200000255DMMSAW_bf5b5150062097a40c8d3ea9a442fb6b_11131&search_date=16122026&expected_price_uuid=01a27e52-e1c1-8031-2e98-490455b5cbfa&static_fare_key=TY%7CP1%7CH0%7CL1_1_12%7CCH0%7CR0%7CTBC1&itinerary_key=adiJGbjbS9uhz1myQCf5cQ&expected_price_source=share&expected_price_currency=usd&expected_price=134",
-    "origin_name": "الدمام",
-    "destination_name": "إسطنبول",
-    "relevant": true
-   },
-   {
-    "id": "a28000704fb53d711ad65d1b6c1b5519",
-    "origin": "JED",
-    "destination": "BAK",
-    "airline": "XY",
-    "airline_title": "Flynas",
-    "depart": "2027-02-13",
-    "ret": null,
-    "price": 660.0,
-    "title": "Flight deals from Jeddah to Baku",
-    "link": "https://www.aviasales.com/search/JED1302BAK1?t=XY18025005001802520000000265JEDGYD_a28000704fb53d711ad65d1b6c1b5519_14636&search_date=16122026&expected_price_uuid=01a27e1f-86a0-8030-20a9-6049e2f43c40&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bEnL10iiwr8DAlgHJciEHQ&expected_price_source=share&expected_price_currency=usd&expected_price=176",
-    "origin_name": "جدة",
-    "destination_name": "باكو",
-    "relevant": true
-   },
-   {
-    "id": "987b8ce65eab6b18f10db34a3265976d",
+    "id": "52f38f4a0731f97a1c2504400b728013",
     "origin": "DMM",
     "destination": "LHE",
-    "airline": "XY",
-    "airline_title": "Flynas",
-    "depart": "2026-12-19",
+    "airline": "9P",
+    "airline_title": "FlyJinnah",
+    "depart": "2027-02-10",
     "ret": null,
-    "price": 697.5,
+    "price": 540.0,
     "title": "Flight deals from Dammam to Lahore",
-    "link": "https://www.aviasales.com/search/DMM1912LHE1?t=XY17976717001797691800000215DMMLHE_987b8ce65eab6b18f10db34a3265976d_15439&search_date=16122026&expected_price_uuid=01a27df0-ebd7-8040-a571-b7e7ee457177&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D6igUprHme0ls0SEiqu8Rg&expected_price_source=share&expected_price_currency=usd&expected_price=186",
+    "link": "https://www.aviasales.com/search/DMM1002LHE1?t=9P18022548001802274300000205DMMLHE_52f38f4a0731f97a1c2504400b728013_12108&search_date=17122026&expected_price_uuid=01a28316-6055-8030-2867-dade1f6e5e4d&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=R1d8KKTfKMXttyab8EAt9g&expected_price_source=share&expected_price_currency=usd&expected_price=144",
     "origin_name": "الدمام",
     "destination_name": "لاهور",
     "relevant": true
    },
    {
-    "id": "cc0faf42e1c49fea2752cd0d057ab49b",
+    "id": "d13faf1c1c3f8e34a8c46272f82b8956",
     "origin": "JED",
-    "destination": "TBS",
-    "airline": "VF",
-    "airline_title": "Ajet",
-    "depart": "2027-03-24",
+    "destination": "LON",
+    "airline": "W6",
+    "airline_title": "Wizz Air",
+    "depart": "2027-11-02",
     "ret": null,
-    "price": 727.5,
-    "title": "Flight deals from Jeddah to Tbilisi",
-    "link": "https://www.aviasales.com/search/JED2403TBS1?t=VF18059103001805943600000495JEDESBTBS_cc0faf42e1c49fea2752cd0d057ab49b_16113&search_date=16122026&expected_price_uuid=01a27e6d-fb34-8031-6a3c-b36a741e7ea1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lgLY54v6udl9ZKlVNiwVpw&expected_price_source=share&expected_price_currency=usd&expected_price=194",
+    "price": 585.0,
+    "title": "Flight deals from Jeddah to London",
+    "link": "https://www.aviasales.com/search/JED0211LON1?t=W618251838001825236900001065JEDBUDLGW_d13faf1c1c3f8e34a8c46272f82b8956_13010&search_date=17122026&expected_price_uuid=01a28334-438a-8030-e301-cc3d406b611e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cuk8yrcb8aFoJIUfxDj1MQ&expected_price_source=share&expected_price_currency=usd&expected_price=156",
     "origin_name": "جدة",
-    "destination_name": "تبليسي",
+    "destination_name": "لندن",
     "relevant": true
    },
    {
-    "id": "3e48ed6cc580f7bcd52e5e7ec981b234",
+    "id": "adba212176e2472c246e3acc96bd30d4",
     "origin": "JED",
-    "destination": "BSZ",
-    "airline": "VF",
-    "airline_title": "Ajet",
-    "depart": "2027-01-20",
+    "destination": "ASM",
+    "airline": "XY",
+    "airline_title": "Flynas",
+    "depart": "2027-02-21",
     "ret": null,
-    "price": 888.75,
-    "title": "Flight deals from Jeddah to Bishkek",
-    "link": "https://www.aviasales.com/search/JED2001BSZ1?t=VF18004671001800517800000665JEDESBBSZ_3e48ed6cc580f7bcd52e5e7ec981b234_19731&search_date=16122026&expected_price_uuid=01a27e9e-6444-8031-6640-07ed6464917c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YuRA0lqfbCdOpO46qLyxCQ&expected_price_source=share&expected_price_currency=usd&expected_price=237",
+    "price": 603.75,
+    "title": "Flight deals from Jeddah to Asmara",
+    "link": "https://www.aviasales.com/search/JED2102ASM1?t=XY18031965001803201600000085JEDASM_adba212176e2472c246e3acc96bd30d4_13487&search_date=17122026&expected_price_uuid=01a28267-c373-8031-64c9-5645be38ba75&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fctYOgh1pXPvL1bFAMbCuQ&expected_price_source=share&expected_price_currency=usd&expected_price=161",
     "origin_name": "جدة",
-    "destination_name": "بيشكك",
+    "destination_name": "أسمرة",
     "relevant": true
    },
    {
-    "id": "5f28ab02a3f7521e3f1a6f2462965753",
+    "id": "7fe6fd718b29c595af9c84a68a414370",
+    "origin": "JED",
+    "destination": "CMB",
+    "airline": "KU",
+    "airline_title": "Kuwait Airways",
+    "depart": "2027-04-09",
+    "ret": null,
+    "price": 641.25,
+    "title": "Flight deals from Jeddah to Colombo",
+    "link": "https://www.aviasales.com/search/JED0904CMB1?t=KU18073032001807346400000570JEDKWICMB_7fe6fd718b29c595af9c84a68a414370_14273&search_date=17122026&expected_price_uuid=01a28332-db9a-8031-2e3d-8e203fbde61b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9VAc4NIXRqhwWN--QHfrbQ&expected_price_source=share&expected_price_currency=usd&expected_price=171",
+    "origin_name": "جدة",
+    "destination_name": "كولومبو",
+    "relevant": true
+   },
+   {
+    "id": "3ad80cdafaf9925f85ce33191f388e12",
+    "origin": "DMM",
+    "destination": "KTM",
+    "airline": "KU",
+    "airline_title": "Kuwait Airways",
+    "depart": "2027-01-21",
+    "ret": null,
+    "price": 765.0,
+    "title": "Flight deals from Dammam to Kathmandu",
+    "link": "https://www.aviasales.com/search/DMM2101KTM1?t=KU18005475001800598800000690DMMKWIKTM_3ad80cdafaf9925f85ce33191f388e12_17116&search_date=17122026&expected_price_uuid=01a282c9-2cbb-8030-e035-717d6a1e92b8&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=4JsriXh0HwS5y8ReCxjBKA&expected_price_source=share&expected_price_currency=usd&expected_price=204",
+    "origin_name": "الدمام",
+    "destination_name": "كاتماندو",
+    "relevant": true
+   },
+   {
+    "id": "601956112788e2a95a8abf88f52641a1",
     "origin": "JED",
     "destination": "ALA",
     "airline": "VF",
     "airline_title": "Ajet",
-    "depart": "2026-12-23",
+    "depart": "2026-12-27",
     "ret": null,
-    "price": 937.5,
+    "price": 873.75,
     "title": "Flight deals from Jeddah to Almaty",
-    "link": "https://www.aviasales.com/search/JED2312ALA1?t=VF17980479001798094700000660JEDESBALA_5f28ab02a3f7521e3f1a6f2462965753_20907&search_date=16122026&expected_price_uuid=01a27ee8-b08b-8030-283f-50c803a41ec2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_jFW0bFVvl1nnh9ZmkMQDg&expected_price_source=share&expected_price_currency=usd&expected_price=250",
+    "link": "https://www.aviasales.com/search/JED2712ALA1?t=VF17983935001798440300000660JEDESBALA_601956112788e2a95a8abf88f52641a1_19430&search_date=17122026&expected_price_uuid=01a28335-6377-8030-2f33-91b2512e3280&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_jFW0bFVvl1nnh9ZmkMQDg&expected_price_source=share&expected_price_currency=usd&expected_price=233",
     "origin_name": "جدة",
     "destination_name": "ألماتي",
     "relevant": true
    },
    {
-    "id": "2ee598474a9f4fcbec9a54dedce0c76e",
+    "id": "be5c8a4bc911f809110d25d334da59bb",
     "origin": "JED",
-    "destination": "OSS",
-    "airline": "4P",
-    "airline_title": "Air Arabia Dammam",
-    "depart": "2026-12-31",
+    "destination": "BSZ",
+    "airline": "VF",
+    "airline_title": "Ajet",
+    "depart": "2026-12-30",
     "ret": null,
-    "price": 952.5,
-    "title": "Flight deals from Jeddah to Osh",
-    "link": "https://www.aviasales.com/search/JED3112OSS1?t=4P17986905001798729800000475JEDDMMOSS_2ee598474a9f4fcbec9a54dedce0c76e_21224&search_date=16122026&expected_price_uuid=01a27eb4-3a5e-8030-acf8-68455655f877&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3uUrbS07ZH8ZXWrWW3T92A&expected_price_source=share&expected_price_currency=usd&expected_price=254",
+    "price": 918.75,
+    "title": "Flight deals from Jeddah to Bishkek",
+    "link": "https://www.aviasales.com/search/JED3012BSZ1?t=VF17986527001798703400000665JEDESBBSZ_be5c8a4bc911f809110d25d334da59bb_20515&search_date=17122026&expected_price_uuid=01a28314-38e9-8030-6570-bfc0fab18b67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YuRA0lqfbCdOpO46qLyxCQ&expected_price_source=share&expected_price_currency=usd&expected_price=245",
     "origin_name": "جدة",
-    "destination_name": "أوش",
+    "destination_name": "بيشكك",
     "relevant": true
    },
    {
-    "id": "3e0f7381c3e5651292cf96574c4e998b",
+    "id": "986d277bf858b30384002ffe35c576ab",
     "origin": "JED",
-    "destination": "LYP",
-    "airline": "XY",
-    "airline_title": "Flynas",
-    "depart": "2026-12-28",
+    "destination": "NQZ",
+    "airline": "VF",
+    "airline_title": "Ajet",
+    "depart": "2026-12-25",
     "ret": null,
-    "price": 975.0,
-    "title": "Flight deals from Jeddah to Faisalabad",
-    "link": "https://www.aviasales.com/search/JED2812LYP1?t=XY17984304001798455000000290JEDLYP_3e0f7381c3e5651292cf96574c4e998b_21722&search_date=16122026&expected_price_uuid=01a27eeb-5c34-8040-23c9-d1a8bc669ba4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xmJSF5JFQPsaGqF9gA38bA&expected_price_source=share&expected_price_currency=usd&expected_price=260",
+    "price": 967.5,
+    "title": "Flight deals from Jeddah to Astana",
+    "link": "https://www.aviasales.com/search/JED2512NQZ1?t=VF17982207001798266300000640JEDESBNQZ_986d277bf858b30384002ffe35c576ab_21603&search_date=17122026&expected_price_uuid=01a28278-5c0e-8030-a24e-2f4fc6602538&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=H9XOucjo_5UQQWa1IWymhw&expected_price_source=share&expected_price_currency=usd&expected_price=258",
     "origin_name": "جدة",
-    "destination_name": "فيصل آباد",
+    "destination_name": "أستانا",
+    "relevant": true
+   },
+   {
+    "id": "c402189aaeb22592367341d70875100c",
+    "origin": "JED",
+    "destination": "TAS",
+    "airline": "EY",
+    "airline_title": "Etihad Airways",
+    "depart": "2027-04-05",
+    "ret": null,
+    "price": 1121.25,
+    "title": "Flight deals from Jeddah to Tashkent",
+    "link": "https://www.aviasales.com/search/JED0504TAS1?t=EY18069384001806975600000500JEDAUHTAS_c402189aaeb22592367341d70875100c_25039&search_date=17122026&expected_price_uuid=01a28274-22e8-8030-a465-76e0aa551694&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH1%7CR0%7CTBC1&itinerary_key=abu3KgK7EctYbxfypu_oDA&expected_price_source=share&expected_price_currency=usd&expected_price=299",
+    "origin_name": "جدة",
+    "destination_name": "طشقند",
+    "relevant": true
+   },
+   {
+    "id": "8033f455b384284a1db15a675a82a12b",
+    "origin": "JED",
+    "destination": "KAN",
+    "airline": "SV",
+    "airline_title": "Saudia",
+    "depart": "2026-12-21",
+    "ret": null,
+    "price": 1380.0,
+    "title": "Flight deals from Jeddah to Kano",
+    "link": "https://www.aviasales.com/search/JED2112KAN1?t=SV17978433001797856800000345JEDKAN_8033f455b384284a1db15a675a82a12b_30839&search_date=17122026&expected_price_uuid=01a2824c-4e94-8030-aaa0-a6e7b402acc2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vCPozyQltkfPZbs_QpVwRA&expected_price_source=share&expected_price_currency=usd&expected_price=368",
+    "origin_name": "جدة",
+    "destination_name": "كانو",
     "relevant": true
    }
   ],
   "news": [
+   {
+    "title": "عروض الطيران رأس السنة 2027.. أسعار رحلات القاهرة إلى دبي في ديسمبر ويناير - شبكة رؤية الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdS01bG9nSnVVblhYN2ZoNG41ZjhkamJ4a3NNNk9UN0d0NEs4Tk1XRlhLakJ4QWRBWGFVX1JldWFpaFp6aDJPVVFzZHVPN0VsaXhOajlGY2Jydi1yMm9jQ2U1NGJNYlZhaU5kY2d6M0t3X1BnQjF1aFJ5OFZ0RFB0T1JjY2ZNbmVabS15RkMwbWc5Vm56aEZHczFmV1RvU0xyRy1Cd0RaOWR0WWNFSHRMVEpHaDAyNks1TGRPa1ZRVlNqUERSMzg0RTVpSUNfOGRWRWJDWGwyWHN4WU1kM05Cbi1QY3gzTXpSVGF3YXBfZnNUaFhSTFJsVGs3bVhOcjBPQTAtajBCd1BXaFRNQmlfdXdlUmdRNUpaWjF5SkV3bW8yYTBNTWRTQjNYNHJMajFIMnlRQWJGdzlldzlQNEQzajJZTQ?oc=5",
+    "published": "2026-12-16T19:13:04+00:00",
+    "source": "شبكة رؤية الإخبارية",
+    "id": "43ba79c3af6ddc38",
+    "query": "المسافر عرض خصم طيران"
+   },
    {
     "title": "خصومات مصر للطيران تصل إلى 50%.. تعرف على موعد انتهاء الحجز - شبكة تواصل الإخبارية",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KRGJiZjlrQ2VRMm5VMTU3eHRnenpCSjZkYTZlQ3daRUVXbGFESjBHUWVqZF8yVElRRXpYX05KYXc5NFpiWEtoN1NMdGtrNndzQnRr?oc=5",
@@ -7539,14 +7558,6 @@
     "source": "الوطن",
     "id": "e50688ef40c8f7a9",
     "query": "المسافر عرض خصم طيران"
-   },
-   {
-    "title": "شركات الطيران السعودية تنافس ركود ما بعد الصيف بعروض خافضة للتكاليف - الشرق الأوسط",
-    "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxOT0NBZ3o5TEd0NWhfMVE4WHEzbFNacXdNTkdxOExTeDkyZ1pabms0d3g0c191UE11OGVJUF9rZ1hUc2RsRUVoOERTX092ZFRGdU1Ra0doVGxpSkRGQ0lqZDJ4cGVBcXE2T0tZWmhJMkk2TUxkMW9sUjNhc3pDU2dqd0N6SkwxS0tzdGZ4R0xWU254bGkzSDVLcjV1cHZXSkNWVm84cDhhZmgzSVEzQjk5ZS11anQyUUhjTFJYT0dtN3QyUkxTS1VIdEt6STVrSFNCTHhWVk5LMFVBbjhlajNjcEctMHA5STdOcmwzbFNoZWNLZlBHaHltdDNqb3dyUFZsaUZ6N2trUE01X0hKdWI0RkllUkptTTVCR2xCOU5uT2hmeDZMaWpKQjBpMWV2ZmY0NzFOU2RmdXQtTVZBM2NLMUJKUkQ4YjNVNjlvQW9RQVV2bVFpOWViT25hV1RUSW5FcmVZQkZLaXAzcnotWG01MWVOWXN4dnpFWTNtcGkzRFZ1ZXVFcFFKNVB2UEt6a2J6NjExZ2Q1TDgyQ1ExQWYyX2llaVM0TkVxdE9aNzZhQnlOV3NMSHEyMHFCQ19aWlViYTUxZHQ0dDh5ek40ZzRpeURIYlh6MExoNThONE5JcXRfWllZQjlLRlh3OHRHcHpoQXJoTGR3NHI5bnZLRF9rNTVRZ2c5UHNqc1lEZ3h4bGxNWVRaaUZWZHNKemlfa3FtMG1wTUYza1RXVFZMQ1RIejZrc2hialRjNllHeWVyQkNrSHRxUTJCYVg4UDhNY1h5M2MwbDJfVQ?oc=5",
-    "published": "2026-12-14T17:09:14+00:00",
-    "source": "الشرق الأوسط",
-    "id": "2b9dcf4b97d39508",
-    "query": "الخطوط السعودية تخفيض تذاكر"
    }
   ],
   "pages": [
